@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>بلال حسين الرفاعي (أبو كرم) | ملف تعريفي مستقل</title>
-  <meta name="description" content="ملف تعريفي مستقل حول سيرة ومسيرة بلال حسين الرفاعي (بلال عبدالغفور علي حسين — أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، عمّان." />
+  <title>بلال عبد الغفور حسين الرفاعي (أبو كرم) | ملف تعريفي مستقل</title>
+  <meta name="description" content="ملف تعريفي مستقل حول سيرة ومسيرة بلال عبد الغفور حسين الرفاعي (أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، عمّان." />
   <meta name="author" content="مهند الخضور" />
   <meta name="robots" content="index, follow" />
 
@@ -21,12 +21,13 @@
     "author": {
       "@type": "Person",
       "name": "مهند الخضور",
-      "url": "https://www.mohannad-alkhdoor.org/"
+      "url": "https://www.mohannad-alkhdoor.org/p/blog-page.html"
     },
     "mainEntity": {
       "@type": "Person",
-      "name": "بلال حسين الرفاعي",
+      "name": "بلال عبد الغفور حسين الرفاعي",
       "alternateName": [
+        "بلال حسين الرفاعي",
         "بلال عبدالغفور علي حسين",
         "مفتش الآثار بلال حسين الرفاعي",
         "بلال حسين",
@@ -34,6 +35,7 @@
         "Bilal Hussain",
         "Bilal Al-Rifai"
       ],
+      "image": "images/bilalmain.jpg",
       "jobTitle": "رئيس القسم الفني في مديرية آثار محافظة العاصمة",
       "description": "باحث ومختص في علم الآثار وآثار الحضارات العربية القديمة في العاصمة عمّان، يشغل منصب رئيس القسم الفني في مديرية آثار محافظة العاصمة.",
       "nationality": {
@@ -146,6 +148,42 @@
       max-width: 940px;
       margin: 0 auto;
       padding: 24px 16px 48px;
+    }
+
+    /* Top Standalone Portrait Bar */
+    .lead-portrait-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .lead-portrait-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-bottom: 3px solid var(--accent-gold);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      box-shadow: var(--shadow-sm);
+      max-width: 310px;
+      width: 100%;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .lead-portrait-card img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .lead-portrait-caption {
+      margin-top: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--primary);
     }
 
     /* Hero Section */
@@ -315,6 +353,16 @@
       color: var(--accent);
     }
 
+    .byline-link {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .byline-link:hover {
+      color: var(--accent);
+    }
+
     /* Tags */
     .tags {
       display: flex;
@@ -378,6 +426,33 @@
       border-radius: 6px;
     }
 
+    .inline-clip {
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #f8fafc;
+      max-width: 440px;
+      cursor: pointer;
+    }
+
+    .inline-clip img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .inline-clip-cap {
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+    }
+
     .link-pill {
       display: inline-flex;
       align-items: center;
@@ -420,6 +495,17 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+
+    .media-thumb {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+      cursor: pointer;
     }
 
     .media-source {
@@ -587,21 +673,26 @@
 
   <div class="container">
 
+    <!-- Standalone Portrait at Top -->
+    <div class="lead-portrait-wrap">
+      <div class="lead-portrait-card" onclick="openLightbox('images/bilalmain.jpg')">
+        <img src="images/bilalmain.jpg" alt="بلال عبد الغفور حسين الرفاعي (أبو كرم)" onerror="this.parentElement.parentElement.style.display='none'" />
+        <div class="lead-portrait-caption">بلال عبد الغفور حسين الرفاعي (أبو كرم)</div>
+      </div>
+    </div>
+
     <!-- Hero Header -->
     <header class="hero">
       <div class="hero-grid">
         <div class="hero-content">
           <span class="hero-badge">ملف تعريفي مستقل • عمّان، الأردن</span>
-          <h1>بلال حسين الرفاعي (أبو كرم)</h1>
+          <h1>بلال عبد الغفور حسين الرفاعي (أبو كرم)</h1>
           <div class="hero-role">رئيس القسم الفني — مديرية آثار محافظة العاصمة • دائرة الآثار العامة</div>
           <p class="hero-bio">
-            توثيق لسيرة الباحث والمختص في علم الآثار وتاريخ الحضارات العربية القديمة <strong>بلال عبدالغفور علي حسين</strong>، ومسيرته الميدانية في صون معالم العاصمة عمّان.
+            توثيق لسيرة الباحث والمختص في علم الآثار وتاريخ الحضارات العربية القديمة <strong>بلال عبد الغفور حسين الرفاعي</strong>، وحضوره الميداني في توثيق وحماية المواقع الأثرية في العاصمة عمّان.
           </p>
           <div class="hero-actions">
-            <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="btn btn-gold">
-              الموقع على الخريطة 📍
-            </a>
-            <a href="https://www.facebook.com/Bilal.Hussain.Arch" target="_blank" rel="noopener" class="btn btn-outline">
+            <a href="https://www.facebook.com/Bilal.Hussain.Arch" target="_blank" rel="noopener" class="btn btn-gold">
               الصفحة الشخصية (Facebook) ↗
             </a>
           </div>
@@ -635,9 +726,11 @@
       <div class="item-list">
         <div class="item-box">
           <p class="item-desc">
-            أعرف أبو كرم منذ نعومة أظفارنا وبداياتنا الأولى؛ إنسان هادئ الطباع ومتزن، قريب من الناس ومحبوب بينهم، ومنذ أيام المدرسة عُرف بمهارته اللافتة في كرة القدم وحضوره المميز في ملاعبها حتى برز كأفضل لاعب في المدرسة، وبقي بنفس الهدوء والروح الجماعية في حياته وعمله في عمّان.
+            أعرف أبو كرم منذ نعومة أظفارنا وبداياتنا الأولى؛ إنسان هادئ الطباع ومتزن، قريب من الناس ومحبوب بينهم، ومنذ أيام المدرسة عُرف بمهارته اللافتة في كرة القدم وحضوره المميز في ملاعبها حتى برز كأفضل لاعب في المدرسة. ومع تقدم العمر وتدرجه في المسؤوليات والمناصب، غلب على طابعه الحزم والجدية وروح القيادة في العمل، وبقي في الوقت ذاته محافظاً على هدوئه واتزانه وروح الجماعية في حياته وعمله في عمّان.
           </p>
-          <div class="byline-stamp">بقلم ورصد: مهند الخضور</div>
+          <div class="byline-stamp">
+            بقلم ورصد: <a href="https://www.mohannad-alkhdoor.org/p/blog-page.html" target="_blank" rel="noopener" class="byline-link">مهند الخضور ↗</a>
+          </div>
           <div class="gallery-item" style="margin-top:14px; max-width:320px;" onclick="openLightbox('images/family-father.jpg')">
             <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" onerror="this.parentElement.style.display='none'" />
             <div class="gallery-caption">مع والده وإخوانه — عمّان</div>
@@ -680,6 +773,10 @@
             الإشراف الفني والميداني على أكثر من 1,583 موقعاً أثرياً مسجلاً في العاصمة عمّان، ومتابعة أعمال الصيانة والترميم والتوثيق، وتقييم المشاريع الإنشائية والعمرانية لحماية التراث الأثري.
           </p>
           <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • عمّان</span>
+          <div class="inline-clip" onclick="openLightbox('images/jordantv2.jpg')">
+            <img src="images/jordantv2.jpg" alt="بلال حسين رئيس القسم الفني في مديرية آثار العاصمة خلال تغطية ميدانية" onerror="this.parentElement.style.display='none'" />
+            <div class="inline-clip-cap">متابعة ميدانية وتوثيق المواقع الأثرية — عمّان</div>
+          </div>
         </div>
 
         <div class="item-box">
@@ -759,6 +856,7 @@
 
         <article class="media-card">
           <div>
+            <img src="images/tv.jpg" alt="لقاء إعلامي مع بلال حسين بين الآثار" class="media-thumb" onclick="openLightbox('images/tv.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">إذاعة الجامعة الأردنية (94.9 FM) • برنامج قصة مكان</div>
             <h3 class="media-title">ضريح النويجيس الأثري في طبربور</h3>
             <p class="media-desc">
@@ -774,6 +872,7 @@
 
         <article class="media-card">
           <div>
+            <img src="images/newday.jpg" alt="تغطية التلفزيون الأردني يوم جديد مع بلال حسين" class="media-thumb" onclick="openLightbox('images/newday.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
             <h3 class="media-title">ربط مباشر من قصر نويجيس — طبربور</h3>
             <p class="media-desc">
@@ -792,6 +891,7 @@
 
         <article class="media-card">
           <div>
+            <img src="images/jordantv.jpg" alt="لقاء تلفزيوني مع بلال حسين في موقع أثري" class="media-thumb" onclick="openLightbox('images/jordantv.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">قناة Amman TV • برنامج صباح الخير يا أردن</div>
             <h3 class="media-title">قصر العبد في عراق الأمير</h3>
             <p class="media-desc">
@@ -827,7 +927,7 @@
     </section>
 
     <footer>
-      <strong>بلال حسين الرفاعي (أبو كرم)</strong> • عمّان، المملكة الأردنية الهاشمية — 2026
+      <strong>بلال عبد الغفور حسين الرفاعي (أبو كرم)</strong> • عمّان، المملكة الأردنية الهاشمية — 2026
       <div>
         <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
           📍 موقع السكن — عمّان، الأردن (افتح الخريطة ↗)
