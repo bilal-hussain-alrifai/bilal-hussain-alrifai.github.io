@@ -40,10 +40,6 @@
         "@type": "Country",
         "name": "Jordan"
       },
-      "children": {
-        "@type": "Person",
-        "name": "كرم بلال حسين الرفاعي"
-      },
       "homeLocation": {
         "@type": "Place",
         "name": "مفتش الآثار بلال حسين الرفاعي — عمّان، الأردن",
@@ -97,8 +93,8 @@
         "التراث الثقافي الأردني"
       ],
       "award": [
-        "جائزة المركز الأول على مشاريع دائرة الآثار العامة للعام 2022 — مشروع تأهيل السفح الجنوبي لموقع جبل القلعة",
-        "جائزة المركز الأول (مشاركة) ضمن مشاريع دائرة الآثار العامة للعام 2023 — مشروع تأهيل السفح الجنوبي",
+        "جائزة مشاريع دائرة الآثار العامة للعام 2022 — مشروع تأهيل السفح الجنوبي لموقع جبل القلعة",
+        "جائزة ضمن مشاريع دائرة الآثار العامة للعام 2023 — مشروع تأهيل السفح الجنوبي",
         "كتاب شكر وتقدير رسمي من مدير عام دائرة الآثار العامة (رقم 121112 بتاريخ 2024/01/09)"
       ],
       "sameAs": [
@@ -176,9 +172,7 @@
     }
 
     .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      display: inline-block;
       background: rgba(212, 163, 75, 0.16);
       color: #f6d594;
       border: 1px solid rgba(212, 163, 75, 0.45);
@@ -187,11 +181,6 @@
       font-size: 0.84rem;
       font-weight: 700;
       margin-bottom: 10px;
-      transition: background-color 0.2s ease;
-    }
-
-    .hero-badge:hover {
-      background: rgba(212, 163, 75, 0.28);
     }
 
     .hero h1 {
@@ -319,6 +308,13 @@
       display: inline-block;
     }
 
+    .byline-stamp {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
     /* Tags */
     .tags {
       display: flex;
@@ -369,17 +365,6 @@
     .item-desc {
       font-size: 0.94rem;
       color: var(--text-secondary);
-    }
-
-    .inline-loc {
-      color: var(--primary);
-      font-weight: 800;
-      border-bottom: 1px dashed var(--accent);
-      padding-bottom: 1px;
-    }
-
-    .inline-loc:hover {
-      color: var(--accent);
     }
 
     .item-meta {
@@ -606,9 +591,7 @@
     <header class="hero">
       <div class="hero-grid">
         <div class="hero-content">
-          <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="hero-badge">
-            📍 ملف تعريفي مستقل • عمّان، الأردن ↗
-          </a>
+          <span class="hero-badge">ملف تعريفي مستقل • عمّان، الأردن</span>
           <h1>بلال حسين الرفاعي (أبو كرم)</h1>
           <div class="hero-role">رئيس القسم الفني — مديرية آثار محافظة العاصمة • دائرة الآثار العامة</div>
           <p class="hero-bio">
@@ -633,7 +616,7 @@
         <span class="stat-label">رئيس القسم الفني — آثار العاصمة</span>
       </div>
       <div class="stat-card">
-        <span class="stat-num">المركز الأول</span>
+        <span class="stat-num">القلعة</span>
         <span class="stat-label">جوائز مشاريع الدائرة (2022–2023)</span>
       </div>
       <div class="stat-card">
@@ -641,8 +624,8 @@
         <span class="stat-label">آثار الحضارات العربية القديمة</span>
       </div>
       <div class="stat-card">
-        <span class="stat-num">4</span>
-        <span class="stat-label">ظهورات إعلامية موثقة</span>
+        <span class="stat-num">مقتطفات</span>
+        <span class="stat-label">ظهورات إعلامية وتلفزيونية</span>
       </div>
     </section>
 
@@ -652,13 +635,9 @@
       <div class="item-list">
         <div class="item-box">
           <p class="item-desc">
-            يُعرف بلال حسين الرفاعي (أبو كرم) بين زملاء الدراسة وكوادر العمل الميداني بالتعاون والهدوء وروح الفريق، إلى جانب حضوره العائلي الفاعل في <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="inline-loc">عمّان 📍</a>، متزوج وله ابن اسمه <strong>كرم</strong>.
+            أعرف أبو كرم منذ نعومة أظفارنا وبداياتنا الأولى؛ إنسان هادئ الطباع ومتزن، قريب من الناس ومحبوب بينهم، ومنذ أيام المدرسة عُرف بمهارته اللافتة في كرة القدم وحضوره المميز في ملاعبها حتى برز كأفضل لاعب في المدرسة، وبقي بنفس الهدوء والروح الجماعية في حياته وعمله في عمّان.
           </p>
-          <div>
-            <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
-              📍 موقع السكن — عمّان، الأردن (افتح الخريطة ↗)
-            </a>
-          </div>
+          <div class="byline-stamp">بقلم ورصد: مهند الخضور</div>
           <div class="gallery-item" style="margin-top:14px; max-width:320px;" onclick="openLightbox('images/family-father.jpg')">
             <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" onerror="this.parentElement.style.display='none'" />
             <div class="gallery-caption">مع والده وإخوانه — عمّان</div>
@@ -676,8 +655,8 @@
           <div class="gallery-caption">في مكتبه — مديرية آثار محافظة العاصمة</div>
         </div>
         <div class="gallery-item" onclick="openLightbox('images/award-2023.jpg')">
-          <img src="images/award-2023.jpg" alt="تكريم المركز الأول لمشاريع دائرة الآثار العامة 2023" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">تكريم المركز الأول لمشاريع الدائرة (2023)</div>
+          <img src="images/award-2023.jpg" alt="تكريم مشاريع دائرة الآثار العامة 2023" onerror="this.parentElement.style.display='none'" />
+          <div class="gallery-caption">تكريم مشاريع الدائرة (2023)</div>
         </div>
         <div class="gallery-item" onclick="openLightbox('images/wadirum.jpg')">
           <img src="images/wadirum.jpg" alt="بلال حسين في جولة ميدانية في وادي رم" onerror="this.parentElement.style.display='none'" />
@@ -735,9 +714,9 @@
       <h2 class="section-title">الجوائز والتكريمات الرسمية</h2>
       <div class="item-list">
         <div class="award-box">
-          <h3 class="item-title">جائزة المركز الأول على مشاريع دائرة الآثار العامة (2022 و 2023)</h3>
+          <h3 class="item-title">تكريم مشاريع دائرة الآثار العامة (2022 و 2023)</h3>
           <p class="item-desc">
-            حصل <strong>مشروع تأهيل السفح الجنوبي لموقع جبل القلعة</strong> بإشراف رئيس القسم الفني بلال حسين على <strong>جائزة المركز الأول</strong> على مشاريع دائرة الآثار العامة للعام 2022، كما نال المشروع <strong>جائزة المركز الأول (مشاركة)</strong> ضمن مشاريع الدائرة للعام 2023.
+            نال <strong>مشروع تأهيل السفح الجنوبي لموقع جبل القلعة</strong> بإشراف رئيس القسم الفني بلال حسين تكريماً ضمن مشاريع دائرة الآثار العامة للعامين 2022 و 2023.
           </p>
         </div>
 
@@ -775,7 +754,7 @@
 
     <!-- Media Citations (External Evidence) -->
     <section class="section-card">
-      <h2 class="section-title">الأرشيف الإعلامي والتغطيات الميدانية الموثقة</h2>
+      <h2 class="section-title">الأرشيف الإعلامي والتغطيات الميدانية</h2>
       <div class="media-grid">
 
         <article class="media-card">
@@ -836,7 +815,7 @@
           </div>
           <div class="media-footer">
             <a href="https://royanews.tv/news/233218" target="_blank" rel="noopener" class="media-btn">
-              الخبر الموثق (رؤيا) ↗
+              الخبر (رؤيا) ↗
             </a>
             <a href="https://www.facebook.com/share/v/1CmYc6M3Er/" target="_blank" rel="noopener" class="media-btn secondary">
               الفيديو (Facebook) ↗
@@ -848,9 +827,12 @@
     </section>
 
     <footer>
-      <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener">
-        <strong>بلال حسين الرفاعي (أبو كرم)</strong> • عمّان، المملكة الأردنية الهاشمية 📍 — 2026
-      </a>
+      <strong>بلال حسين الرفاعي (أبو كرم)</strong> • عمّان، المملكة الأردنية الهاشمية — 2026
+      <div>
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
+          📍 موقع السكن — عمّان، الأردن (افتح الخريطة ↗)
+        </a>
+      </div>
       <p class="footer-note">
         ملاحظة: هذه الصفحة ملف تعريفي ومعرفي مستقل لغايات التوثيق الشخصي والمهني، ولا تمثل أي دائرة أو جهة حكومية أو رسمية.
       </p>
