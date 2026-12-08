@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>بلال حسين الرفاعي (أبو كرم) | ملف تعريفي وتوثيقي</title>
-  <meta name="description" content="ملف تعريفي وتوثيقي حول سيرة ومسيرة بلال حسين الرفاعي (بلال عبدالغفور علي حسين — أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، إعداد: مهند الخضور." />
+  <title>بلال حسين الرفاعي (أبو كرم) | ملف تعريفي مستقل</title>
+  <meta name="description" content="ملف تعريفي مستقل حول سيرة ومسيرة بلال حسين الرفاعي (بلال عبدالغفور علي حسين — أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، عمّان." />
   <meta name="author" content="مهند الخضور" />
   <meta name="robots" content="index, follow" />
 
@@ -28,6 +28,7 @@
       "name": "بلال حسين الرفاعي",
       "alternateName": [
         "بلال عبدالغفور علي حسين",
+        "مفتش الآثار بلال حسين الرفاعي",
         "بلال حسين",
         "أبو كرم",
         "Bilal Hussain",
@@ -43,6 +44,18 @@
         "@type": "Person",
         "name": "كرم بلال حسين الرفاعي"
       },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "مفتش الآثار بلال حسين الرفاعي — عمّان، الأردن",
+        "identifier": "ChIJj1JnQQBfGxURlcsKlm3G7dE",
+        "hasMap": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "عمّان",
+          "addressRegion": "محافظة العاصمة",
+          "addressCountry": "JO"
+        }
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "عمّان",
@@ -54,14 +67,11 @@
         "name": "دائرة الآثار العامة الأردنية",
         "alternateName": "Department of Antiquities of Jordan",
         "department": "مديرية آثار محافظة العاصمة",
-        "url": "https://doa.gov.jo/",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "شارع الأردن / شارع عبد المنعم الرفاعي",
           "addressLocality": "عمّان",
           "addressCountry": "JO"
-        },
-        "hasMap": "https://maps.app.goo.gl/D3DJ9fhBwxn47JNLA?g_st=aw"
+        }
       },
       "alumniOf": [
         {
@@ -92,8 +102,8 @@
         "كتاب شكر وتقدير رسمي من مدير عام دائرة الآثار العامة (رقم 121112 بتاريخ 2024/01/09)"
       ],
       "sameAs": [
-        "https://www.facebook.com/Bilal.Hussain.Arch",
-        "https://doa.gov.jo/"
+        "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE",
+        "https://www.facebook.com/Bilal.Hussain.Arch"
       ]
     }
   }
@@ -142,29 +152,6 @@
       padding: 24px 16px 48px;
     }
 
-    /* Editorial Top Note */
-    .editorial-banner {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-right: 4px solid var(--accent);
-      border-radius: 10px;
-      padding: 10px 16px;
-      margin-bottom: 16px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text-secondary);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .editorial-banner span strong {
-      color: var(--primary);
-    }
-
     /* Hero Section */
     .hero {
       background: linear-gradient(135deg, var(--primary) 0%, #16334b 100%);
@@ -184,40 +171,14 @@
       gap: 26px;
     }
 
-    .avatar-wrap {
-      flex-shrink: 0;
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      border: 3px solid var(--accent-gold);
-      background-color: var(--primary-light);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-    }
-
-    .avatar-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-    }
-
-    .avatar-fallback {
-      font-size: 2.2rem;
-      font-weight: 800;
-      color: var(--accent-gold);
-    }
-
     .hero-content {
       flex: 1;
     }
 
     .hero-badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: rgba(212, 163, 75, 0.16);
       color: #f6d594;
       border: 1px solid rgba(212, 163, 75, 0.45);
@@ -226,6 +187,11 @@
       font-size: 0.84rem;
       font-weight: 700;
       margin-bottom: 10px;
+      transition: background-color 0.2s ease;
+    }
+
+    .hero-badge:hover {
+      background: rgba(212, 163, 75, 0.28);
     }
 
     .hero h1 {
@@ -353,34 +319,6 @@
       display: inline-block;
     }
 
-    /* Biographical Grid */
-    .bio-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      margin-top: 16px;
-    }
-
-    .bio-box {
-      background: #ffffff;
-      border: 1px solid #eadbc4;
-      border-radius: 10px;
-      padding: 15px 17px;
-    }
-
-    .bio-box h3 {
-      font-size: 0.96rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-bottom: 5px;
-    }
-
-    .bio-box p {
-      font-size: 0.89rem;
-      color: var(--text-secondary);
-      line-height: 1.72;
-    }
-
     /* Tags */
     .tags {
       display: flex;
@@ -433,6 +371,17 @@
       color: var(--text-secondary);
     }
 
+    .inline-loc {
+      color: var(--primary);
+      font-weight: 800;
+      border-bottom: 1px dashed var(--accent);
+      padding-bottom: 1px;
+    }
+
+    .inline-loc:hover {
+      color: var(--accent);
+    }
+
     .item-meta {
       display: inline-block;
       margin-top: 8px;
@@ -448,17 +397,18 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      margin-top: 10px;
+      margin-top: 12px;
       font-size: 0.85rem;
       font-weight: 700;
       color: var(--primary);
-      background: #eef2f6;
-      padding: 5px 12px;
-      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid #ead8bc;
+      padding: 6px 13px;
+      border-radius: 8px;
     }
 
     .link-pill:hover {
-      background: #dce4ee;
+      background: #f3e8d6;
     }
 
     /* Awards Highlight */
@@ -621,6 +571,16 @@
       line-height: 1.8;
     }
 
+    .footer-note {
+      margin-top: 6px;
+      font-size: 0.79rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
     @media (max-width: 768px) {
       .hero-grid {
         flex-direction: column;
@@ -632,7 +592,6 @@
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .bio-grid,
       .media-grid {
         grid-template-columns: 1fr;
       }
@@ -643,32 +602,21 @@
 
   <div class="container">
 
-    <!-- Editorial Attribution Banner -->
-    <div class="editorial-banner">
-      <span>ملف تعريفي وتوثيقي مستقل • <strong>إعداد وتوثيق: مهند الخضور</strong></span>
-      <span>المرجع: السجل الميداني والعائلي — عمّان</span>
-    </div>
-
     <!-- Hero Header -->
     <header class="hero">
       <div class="hero-grid">
-        <div class="avatar-wrap">
-          <img src="images/profile.jpg" alt="بلال حسين الرفاعي (أبو كرم)" onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='block';" />
-          <span class="avatar-fallback" id="avatarFallback" style="display:none;">ب ح</span>
-        </div>
         <div class="hero-content">
-          <span class="hero-badge">بطاقة تعريفية موثقة • عمّان، الأردن</span>
+          <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="hero-badge">
+            📍 ملف تعريفي مستقل • عمّان، الأردن ↗
+          </a>
           <h1>بلال حسين الرفاعي (أبو كرم)</h1>
           <div class="hero-role">رئيس القسم الفني — مديرية آثار محافظة العاصمة • دائرة الآثار العامة</div>
           <p class="hero-bio">
-            توثيق لسيرة الباحث والمختص في علم الآثار وتاريخ الحضارات العربية القديمة <strong>بلال عبدالغفور علي حسين</strong>، ومسيرته الميدانية في صون معالم العاصمة عمّان، إلى جانب ملامح نشأته العائلية والاجتماعية.
+            توثيق لسيرة الباحث والمختص في علم الآثار وتاريخ الحضارات العربية القديمة <strong>بلال عبدالغفور علي حسين</strong>، ومسيرته الميدانية في صون معالم العاصمة عمّان.
           </p>
           <div class="hero-actions">
-            <a href="https://doa.gov.jo/" target="_blank" rel="noopener" class="btn btn-gold">
-              دائرة الآثار العامة ↗
-            </a>
-            <a href="https://maps.app.goo.gl/D3DJ9fhBwxn47JNLA?g_st=aw" target="_blank" rel="noopener" class="btn btn-outline">
-              موقع مديرية آثار العاصمة ↗
+            <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="btn btn-gold">
+              الموقع على الخريطة 📍
             </a>
             <a href="https://www.facebook.com/Bilal.Hussain.Arch" target="_blank" rel="noopener" class="btn btn-outline">
               الصفحة الشخصية (Facebook) ↗
@@ -681,10 +629,6 @@
     <!-- Key Metrics -->
     <section class="stats-grid" aria-label="ملخص البيانات">
       <div class="stat-card">
-        <span class="stat-num">أبو كرم</span>
-        <span class="stat-label">متزوج وله ابنه "كرم"</span>
-      </div>
-      <div class="stat-card">
         <span class="stat-num">2017 – الآن</span>
         <span class="stat-label">رئيس القسم الفني — آثار العاصمة</span>
       </div>
@@ -696,30 +640,29 @@
         <span class="stat-num">ماجستير</span>
         <span class="stat-label">آثار الحضارات العربية القديمة</span>
       </div>
+      <div class="stat-card">
+        <span class="stat-num">4</span>
+        <span class="stat-label">ظهورات إعلامية موثقة</span>
+      </div>
     </section>
 
-    <!-- Third-Person Biographical & Social Context -->
+    <!-- Human touch -->
     <section class="section-card biographical-note">
-      <h2 class="section-title">السياق العائلي والملامح الشخصية (بقلم العائلة)</h2>
-      <p class="item-desc">
-        ينتمي <strong>بلال حسين الرفاعي (أبو كرم)</strong> إلى أسرة أردنية مترابطة في العاصمة عمّان، وهو متزوج وله ابن اسمه <strong>كرم</strong>. يوثّق المقربون وزملاء الدراسة والعمل مسيرته بوصفه شخصية تجمع بين الجدية الميدانية والتواضع الاجتماعي، مع ارتباط وثيق بوالده وإخوانه الذين يشكّلون الركيزة الأساسية في حياته.
-      </p>
-      <div class="bio-grid">
-        <div class="bio-box">
-          <h3>الرابطة العائلية والبرّ</h3>
-          <p>حضور عائلي فاعل يقوم على البرّ بوالده والتكاتف المستمر مع إخوانه وأقاربه في مختلف المناسبات الاجتماعية في عمّان.</p>
-        </div>
-        <div class="bio-box">
-          <h3>التلاوة وعذوبة الصوت</h3>
-          <p>اشتهر بين أهله ومحيطه منذ الصغر بجمال صوته وإتقانه لتلاوة القرآن الكريم، وهو جانب يلازم حضوره في المجالس العائلية.</p>
-        </div>
-        <div class="bio-box">
-          <h3>النشاط الرياضي المبكر</h3>
-          <p>برزت لياقته ومهارته الرياضية في مرحلة الدراسة الثانوية، حيث عُرف كأحد أبرز لاعبي كرة القدم على مستوى مدرسته.</p>
-        </div>
-        <div class="bio-box">
-          <h3>التقدير المهني والزمالة</h3>
-          <p>يحظى بتقدير زملاء الدراسة وكوادر العمل الميداني لما عُرف عنه من تعاون، هدوء، وحرص على العمل بروح الفريق الواحد.</p>
+      <h2 class="section-title">لمحة إنسانية</h2>
+      <div class="item-list">
+        <div class="item-box">
+          <p class="item-desc">
+            يُعرف بلال حسين الرفاعي (أبو كرم) بين زملاء الدراسة وكوادر العمل الميداني بالتعاون والهدوء وروح الفريق، إلى جانب حضوره العائلي الفاعل في <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="inline-loc">عمّان 📍</a>، متزوج وله ابن اسمه <strong>كرم</strong>.
+          </p>
+          <div>
+            <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
+              📍 موقع السكن — عمّان، الأردن (افتح الخريطة ↗)
+            </a>
+          </div>
+          <div class="gallery-item" style="margin-top:14px; max-width:320px;" onclick="openLightbox('images/family-father.jpg')">
+            <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" onerror="this.parentElement.style.display='none'" />
+            <div class="gallery-caption">مع والده وإخوانه — عمّان</div>
+          </div>
         </div>
       </div>
     </section>
@@ -728,18 +671,6 @@
     <section class="section-card" id="gallerySection">
       <h2 class="section-title">أرشيف الصور والوثائق</h2>
       <div class="gallery-grid">
-        <div class="gallery-item" onclick="openLightbox('images/family-father.jpg')">
-          <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">مع والده وإخوانه — عمّان</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/family-brothers.jpg')">
-          <img src="images/family-brothers.jpg" alt="بلال حسين الرفاعي برفقة إخوانه" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">أبو كرم برفقة إخوانه</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/family-nephew.jpg')">
-          <img src="images/family-nephew.jpg" alt="بلال حسين الرفاعي مع ابن أخته مهند الخضور" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">مع ابن أخته مهند الخضور</div>
-        </div>
         <div class="gallery-item" onclick="openLightbox('images/office.jpg')">
           <img src="images/office.jpg" alt="مكتب رئيس القسم الفني بلال حسين" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">في مكتبه — مديرية آثار محافظة العاصمة</div>
@@ -769,11 +700,7 @@
           <p class="item-desc">
             الإشراف الفني والميداني على أكثر من 1,583 موقعاً أثرياً مسجلاً في العاصمة عمّان، ومتابعة أعمال الصيانة والترميم والتوثيق، وتقييم المشاريع الإنشائية والعمرانية لحماية التراث الأثري.
           </p>
-          <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • مقر المديرية: عمّان – شارع الأردن</span>
-          <br />
-          <a href="https://maps.app.goo.gl/D3DJ9fhBwxn47JNLA?g_st=aw" target="_blank" rel="noopener" class="link-pill">
-            توثيق الموقع الجغرافي للمديرية (Google Maps) ↗
-          </a>
+          <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • عمّان</span>
         </div>
 
         <div class="item-box">
@@ -921,8 +848,12 @@
     </section>
 
     <footer>
-      ملف تعريفي وتوثيقي مستقل لـ <strong>بلال حسين الرفاعي (أبو كرم)</strong><br />
-      إعداد وتنسيق: <strong>مهند الخضور</strong> • 2026
+      <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener">
+        <strong>بلال حسين الرفاعي (أبو كرم)</strong> • عمّان، المملكة الأردنية الهاشمية 📍 — 2026
+      </a>
+      <p class="footer-note">
+        ملاحظة: هذه الصفحة ملف تعريفي ومعرفي مستقل لغايات التوثيق الشخصي والمهني، ولا تمثل أي دائرة أو جهة حكومية أو رسمية.
+      </p>
     </footer>
 
   </div>
