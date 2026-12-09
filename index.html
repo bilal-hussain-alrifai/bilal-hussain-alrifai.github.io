@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title> بلال الرفاعي (أبو كرم) | الملف التعريفي </title>
+  <title>بلال الرفاعي (أبو كرم) | الملف التعريفي</title>
   <meta name="description" content="ملف تعريفي مستقل حول سيرة ومسيرة بلال عبد الغفور حسين الرفاعي (أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، عمّان." />
   <meta name="author" content="مهند الخضور" />
   <link rel="canonical" href="https://bilal-hussain-alrifai.github.io/" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-<meta name="google-site-verification" content="8pkuNaWarQ9bhdLns8Hrkq9WYypRUMW0HW5rSvTjEZ4" />
+  <meta name="google-site-verification" content="8pkuNaWarQ9bhdLns8Hrkq9WYypRUMW0HW5rSvTjEZ4" />
+
   <!-- Open Graph / WhatsApp Link Preview -->
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="ar_AR" />
@@ -18,7 +19,7 @@
   <meta property="og:url" content="https://bilal-hussain-alrifai.github.io/" />
   <meta property="og:image" content="https://bilal-hussain-alrifai.github.io/images/abokaram.jpg" />
   <meta property="og:image:secure_url" content="https://bilal-hussain-alrifai.github.io/images/abokaram.jpg" />
-  <meta property="og:image:type" content="image/jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:alt" content="بلال عبد الغفور حسين الرفاعي (أبو كرم)" />
 
   <!-- Twitter Card -->
@@ -26,12 +27,19 @@
   <meta name="twitter:title" content="بلال عبد الغفور حسين الرفاعي (أبو كرم) | ملف تعريفي مستقل" />
   <meta name="twitter:description" content="ملف تعريفي مستقل حول سيرة ومسيرة بلال عبد الغفور حسين الرفاعي (أبو كرم)، رئيس القسم الفني في مديرية آثار محافظة العاصمة، عمّان." />
   <meta name="twitter:image" content="https://bilal-hussain-alrifai.github.io/images/abokaram.jpg" />
-  <meta name="twitter:alt" content="بلال عبد الغفور حسين الرفاعي (أبو كرم)" />
+  <meta name="twitter:image:alt" content="بلال عبد الغفور حسين الرفاعي (أبو كرم)" />
 
-  <!-- Google Fonts: Cairo -->
+  <!-- Preload LCP Hero Image -->
+  <link rel="preload" as="image" href="images/bilalmain.jpg" fetchpriority="high" />
+
+  <!-- Non-Render-Blocking Google Fonts: Cairo -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet" />
+  </noscript>
 
   <!-- Structured Data: JSON-LD Schema -->
   <script type="application/ld+json">
@@ -237,7 +245,7 @@
 
     .hero-role {
       font-size: 1.05rem;
-      font-weight: 600;
+      font-weight: 700;
       color: #e2e8f0;
       margin-bottom: 12px;
     }
@@ -602,7 +610,7 @@
       text-align: center;
       color: var(--text-secondary);
       font-size: 0.86rem;
-      font-weight: 600;
+      font-weight: 700;
       padding-top: 12px;
       line-height: 1.8;
     }
@@ -610,7 +618,7 @@
     .footer-note {
       margin-top: 6px;
       font-size: 0.79rem;
-      font-weight: 500;
+      font-weight: 400;
       color: var(--text-secondary);
       max-width: 720px;
       margin-left: auto;
@@ -638,9 +646,9 @@
 
   <div class="container">
 
-    <!-- Full-Width Lead Portrait -->
+    <!-- Full-Width Lead Portrait (LCP Priority) -->
     <div class="lead-portrait-card" onclick="openLightbox('images/bilalmain.jpg')">
-      <img src="images/bilalmain.jpg" alt="بلال عبد الغفور حسين الرفاعي (أبو كرم)" onerror="this.parentElement.style.display='none'" />
+      <img src="images/bilalmain.jpg" alt="بلال عبد الغفور حسين الرفاعي (أبو كرم)" width="900" height="360" fetchpriority="high" decoding="async" onerror="this.parentElement.style.display='none'" />
     </div>
 
     <!-- Hero Header -->
@@ -674,7 +682,7 @@
             بقلم ورصد: <a href="https://www.mohannad-alkhdoor.org/p/blog-page.html" target="_blank" rel="noopener" class="byline-link">مهند الخضور ↗</a>
           </div>
           <div class="gallery-item" style="margin-top:14px; max-width:320px;" onclick="openLightbox('images/family-father.jpg')">
-            <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" onerror="this.parentElement.style.display='none'" />
+            <img src="images/family-father.jpg" alt="بلال حسين الرفاعي مع والده وإخوانه" width="320" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
             <div class="gallery-caption">مع والده وإخوانه — عمّان</div>
           </div>
         </div>
@@ -686,19 +694,19 @@
       <h2 class="section-title">أرشيف الصور والوثائق</h2>
       <div class="gallery-grid">
         <div class="gallery-item" onclick="openLightbox('images/office.jpg')">
-          <img src="images/office.jpg" alt="مكتب رئيس القسم الفني بلال حسين" onerror="this.parentElement.style.display='none'" />
+          <img src="images/office.jpg" alt="مكتب رئيس القسم الفني بلال حسين" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">في مكتبه — مديرية آثار محافظة العاصمة</div>
         </div>
         <div class="gallery-item" onclick="openLightbox('images/award-2023.jpg')">
-          <img src="images/award-2023.jpg" alt="تكريم مشاريع دائرة الآثار العامة 2023" onerror="this.parentElement.style.display='none'" />
+          <img src="images/award-2023.jpg" alt="تكريم مشاريع دائرة الآثار العامة 2023" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">تكريم مشاريع الدائرة (2023)</div>
         </div>
         <div class="gallery-item" onclick="openLightbox('images/wadirum.jpg')">
-          <img src="images/wadirum.jpg" alt="بلال حسين في جولة ميدانية في وادي رم" onerror="this.parentElement.style.display='none'" />
+          <img src="images/wadirum.jpg" alt="بلال حسين في جولة ميدانية في وادي رم" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">جولة ميدانية في وادي رم</div>
         </div>
         <div class="gallery-item" onclick="openLightbox('images/thanks-letter.jpg')">
-          <img src="images/thanks-letter.jpg" alt="كتاب شكر وتقدير من دائرة الآثار العامة" onerror="this.parentElement.style.display='none'" />
+          <img src="images/thanks-letter.jpg" alt="كتاب شكر وتقدير من دائرة الآثار العامة" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">وثيقة كتاب الشكر الرسمي من مدير عام الدائرة (2024)</div>
         </div>
       </div>
@@ -716,7 +724,7 @@
           </p>
           <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • عمّان</span>
           <div class="inline-clip" onclick="openLightbox('images/Jordantv2.jpg')">
-            <img src="images/Jordantv2.jpg" alt="بلال حسين رئيس القسم الفني في مديرية آثار العاصمة خلال تغطية ميدانية" onerror="this.parentElement.style.display='none'" />
+            <img src="images/Jordantv2.jpg" alt="بلال حسين رئيس القسم الفني في مديرية آثار العاصمة خلال تغطية ميدانية" width="440" height="215" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
             <div class="inline-clip-cap">متابعة ميدانية وتوثيق المواقع الأثرية — عمّان</div>
           </div>
         </div>
@@ -798,7 +806,7 @@
 
         <article class="media-card">
           <div>
-            <img src="images/tv.jpg" alt="لقاء إعلامي مع بلال حسين بين الآثار" class="media-thumb" onclick="openLightbox('images/tv.jpg')" onerror="this.style.display='none'" />
+            <img src="images/tv.jpg" alt="لقاء إعلامي مع بلال حسين بين الآثار" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/tv.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">إذاعة الجامعة الأردنية (94.9 FM) • برنامج قصة مكان</div>
             <h3 class="media-title">ضريح النويجيس الأثري في طبربور</h3>
             <p class="media-desc">
@@ -814,7 +822,7 @@
 
         <article class="media-card">
           <div>
-            <img src="images/newday.jpg" alt="تغطية التلفزيون الأردني يوم جديد مع بلال حسين" class="media-thumb" onclick="openLightbox('images/newday.jpg')" onerror="this.style.display='none'" />
+            <img src="images/newday.jpg" alt="تغطية التلفزيون الأردني يوم جديد مع بلال حسين" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/newday.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
             <h3 class="media-title">ربط مباشر من قصر نويجيس — طبربور</h3>
             <p class="media-desc">
@@ -833,7 +841,7 @@
 
         <article class="media-card">
           <div>
-            <img src="images/jordantv.jpg" alt="لقاء تلفزيوني مع بلال حسين في موقع أثري" class="media-thumb" onclick="openLightbox('images/jordantv.jpg')" onerror="this.style.display='none'" />
+            <img src="images/jordantv.jpg" alt="لقاء تلفزيوني مع بلال حسين في موقع أثري" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/jordantv.jpg')" onerror="this.style.display='none'" />
             <div class="media-source">قناة Amman TV • برنامج صباح الخير يا أردن</div>
             <h3 class="media-title">قصر العبد في عراق الأمير</h3>
             <p class="media-desc">
@@ -869,7 +877,7 @@
     </section>
 
     <footer>
-      <strong> ملف تعريفي وتوثيقي مستقل لـ بلال حسين الرفاعي (أبو كرم) </strong> عمّان ، المملكة الأردنية الهاشمية
+      <strong>ملف تعريفي وتوثيقي مستقل لـ بلال حسين الرفاعي (أبو كرم)</strong> عمّان، المملكة الأردنية الهاشمية
       <div>
         <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
           📍 العنوان — عمّان، الأردن (عرض على الخريطة ↗)
