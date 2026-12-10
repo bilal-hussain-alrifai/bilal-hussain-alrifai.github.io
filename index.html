@@ -47,7 +47,7 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "datePublished": "2026-12-09T13:16:00+03:00",
-    "dateModified": "2026-12-10T17:29:00+03:00",
+    "dateModified": "2026-12-10T20:27:00+03:00",
     "author": {
       "@type": "Person",
       "name": "مهند الخضور",
@@ -402,25 +402,36 @@
       border-radius: 6px;
     }
 
-    .inline-clip {
-      margin-top: 12px;
+    /* Dual Photos Inside Unified Card */
+    .dual-photos {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .dual-photo-card {
       border: 1px solid var(--border);
       border-radius: 10px;
       overflow: hidden;
       background: #f8fafc;
-      max-width: 440px;
       cursor: pointer;
     }
 
-    .inline-clip img {
+    .dual-photo-card img {
       width: 100%;
-      height: 215px;
+      height: 220px;
       object-fit: cover;
       object-position: top center;
       display: block;
+      transition: transform 0.25s ease;
     }
 
-    .inline-clip-cap {
+    .dual-photo-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .dual-photo-cap {
       padding: 8px 12px;
       font-size: 0.82rem;
       font-weight: 700;
@@ -639,7 +650,8 @@
       .hero-actions {
         justify-content: center;
       }
-      .media-grid {
+      .media-grid,
+      .dual-photos {
         grid-template-columns: 1fr;
       }
     }
@@ -716,14 +728,6 @@
           <img src="images/thanks-letter.jpg" alt="كتاب شكر وتقدير من دائرة الآثار العامة" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
           <div class="gallery-caption">وثيقة كتاب الشكر الرسمي من مدير عام الدائرة (2024)</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('images/bilal with zahi hawas.jpg')">
-          <img src="images/bilal with zahi hawas.jpg" alt="رئيس القسم الفني بلال الرفاعي يقدم شرحاً ميدانياً لعالم الآثار البروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة في جبل القلعة" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">شرح ميداني لعالم الآثار البروفيسور زاهي حواس بحضور وزيرة السياحة والآثار ومدير عام دائرة الآثار العامة — جبل القلعة</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/with hawas 2.jpg')">
-          <img src="images/with hawas 2.jpg" alt="جولة ميدانية في موقع جبل القلعة تجمع بلال الرفاعي بالبروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">جولة تفقدية في موقع جبل القلعة مع البروفيسور زاهي حواس والقيادات السياحية والأثرية</div>
-        </div>
       </div>
     </section>
 
@@ -738,10 +742,6 @@
             الإشراف الفني والميداني على أكثر من 1,583 موقعاً أثرياً مسجلاً في العاصمة عمّان، ومتابعة أعمال الصيانة والترميم والتوثيق، وتقييم المشاريع الإنشائية والعمرانية لحماية التراث الأثري.
           </p>
           <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • عمّان</span>
-          <div class="inline-clip" onclick="openLightbox('images/Jordantv2.jpg')">
-            <img src="images/Jordantv2.jpg" alt="بلال حسين رئيس القسم الفني في مديرية آثار العاصمة خلال تغطية ميدانية" width="440" height="215" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-            <div class="inline-clip-cap">متابعة ميدانية وتوثيق المواقع الأثرية — عمّان</div>
-          </div>
         </div>
 
         <div class="item-box">
@@ -760,6 +760,16 @@
             تقديم العرض العلمي والتاريخي والمعماري الميداني لموقع جبل القلعة الأثري وطبقاته الحضارية المتعاقبة لعالم الآثار المصري البارز <strong>البروفيسور الدكتور زاهي حواس</strong>، بحضور <strong>معالي وزيرة السياحة والآثار</strong> و<strong>عطوفة مدير عام دائرة الآثار العامة</strong>، واستعراض القيمة الاستثنائية للموقع ومشاريع التأهيل والحفاظ الأثري المنفذة في قلب العاصمة عمّان.
           </p>
           <span class="item-meta">مرافقة علمية وبروتوكولية • موقع جبل القلعة – عمّان</span>
+          <div class="dual-photos">
+            <div class="dual-photo-card" onclick="openLightbox('images/bilal with zahi hawas.jpg')">
+              <img src="images/bilal with zahi hawas.jpg" alt="رئيس القسم الفني بلال الرفاعي يقدم شرحاً ميدانياً لعالم الآثار البروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة في جبل القلعة" width="420" height="220" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
+              <div class="dual-photo-cap">تقديم الشرح العلمي والمعماري للبروفيسور زاهي حواس والوفد الرسمي</div>
+            </div>
+            <div class="dual-photo-card" onclick="openLightbox('images/with hawas 2.jpg')">
+              <img src="images/with hawas 2.jpg" alt="مرافقة علمية في موقع جبل القلعة تجمع بلال الرفاعي بالبروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة" width="420" height="220" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
+              <div class="dual-photo-cap">مرافقة البروفيسور زاهي حواس ووزيرة السياحة ومدير عام الآثار في أرجاء الموقع</div>
+            </div>
+          </div>
         </div>
 
         <div class="item-box">
@@ -844,50 +854,63 @@
 
         <article class="media-card">
           <div>
-            <img src="images/with hawas 2.jpg" alt="جولة ميدانية في موقع جبل القلعة تجمع رئيس القسم الفني بلال الرفاعي بالبروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/with hawas 2.jpg')" onerror="this.style.display='none'" />
-            <div class="media-source">توثيق ميداني وبروتوكولي • موقع جبل القلعة</div>
-            <h3 class="media-title">شرح ميداني لعالم الآثار البروفيسور زاهي حواس والقيادات السياحية والأثرية</h3>
+            <img src="images/Jordantv2.jpg" alt="لقاء رئيس القسم الفني في مديرية آثار محافظة العاصمة بلال حسين عبر برنامج يوم جديد على التلفزيون الأردني في كهوف طوبيا بعراق الأمير" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/Jordantv2.jpg')" onerror="this.style.display='none'" />
+            <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
+            <h3 class="media-title">كهوف طوبيا في عراق الأمير.. لوحات طبيعية خلابة</h3>
             <p class="media-desc">
-              تقديم العرض العلمي والتاريخي والمعماري لموقع جبل القلعة الأثري وطبقاته الحضارية لعالم الآثار المصري البارز <strong>البروفيسور الدكتور زاهي حواس</strong>، بحضور <strong>معالي وزيرة السياحة والآثار</strong> و<strong>عطوفة مدير عام دائرة الآثار العامة</strong>، واستعراض مشاريع التأهيل والحفاظ الأثري في قلب العاصمة عمّان.
+              لقاء ميداني مع رئيس القسم الفني في مديرية آثار محافظة العاصمة بلال حسين عبر برنامج «يوم جديد» على التلفزيون الأردني، يستعرض موقع كهوف طوبيا الأثري في منطقة عراق الأمير.
             </p>
           </div>
           <div class="media-footer">
-            <button type="button" onclick="openLightbox('images/bilal with zahi hawas.jpg')" class="media-btn" style="border:none; cursor:pointer;">
-              صورة الشرح الميداني ↗
-            </button>
-            <button type="button" onclick="openLightbox('images/with hawas 2.jpg')" class="media-btn secondary" style="cursor:pointer;">
-              صورة الجولة ↗
-            </button>
-          </div>
-        </article>
-
-        <article class="media-card">
-          <div>
-            <img src="images/tv.jpg" alt="لقاء إعلامي مع بلال حسين بين الآثار" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/tv.jpg')" onerror="this.style.display='none'" />
-            <div class="media-source">إذاعة الجامعة الأردنية (94.9 FM) • برنامج قصة مكان</div>
-            <h3 class="media-title">ضريح النويجيس الأثري في طبربور</h3>
-            <p class="media-desc">
-              لقاء إذاعي مفصل حول تاريخ ضريح النويجيس الروماني (القرن الثاني الميلادي) وارتباطه بمدينة فيلادلفيا وطرق الديكابولس، وهندسته المعمارية وجهود الحفاظ عليه، تحدّث خلاله رئيس القسم الفني بلال حسين الرفاعي.
-            </p>
-          </div>
-          <div class="media-footer">
-            <a href="https://www.youtube.com/watch?v=t1WjWqgmhrA" target="_blank" rel="noopener" class="media-btn">
-              مرجع اللقاء (YouTube) ↗
+            <a href="https://www.facebook.com/share/v/1L9cGoFQh1/" target="_blank" rel="noopener" class="media-btn">
+              مرجع اللقاء (Facebook) ↗
             </a>
           </div>
         </article>
 
         <article class="media-card">
           <div>
-            <img src="images/newday.jpg" alt="تغطية التلفزيون الأردني يوم جديد مع بلال حسين" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/newday.jpg')" onerror="this.style.display='none'" />
-            <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
-            <h3 class="media-title">ربط مباشر من قصر نويجيس — طبربور</h3>
+            <img src="images/alabedcastle.jpg" alt="لقاء رئيس القسم الفني بلال حسين الرفاعي في قصر العبد بعراق الأمير ضمن برنامج صباح الخير يا أردن على قناة Amman TV" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/alabedcastle.jpg')" onerror="this.style.display='none'" />
+            <div class="media-source">قناة Amman TV • برنامج صباح الخير يا أردن (خفايا الحكاية)</div>
+            <h3 class="media-title">قصر العبد في عراق الأمير</h3>
             <p class="media-desc">
-              تغطية ميدانية مباشرة من أمام الضريح تستعرض قوانين الدفن الرومانية خارج حدود المدينة، وتفاصيل البناء ومشاريع التطوير السياحي في العاصمة عمّان، بمتابعة ميدانية من رئيس القسم الفني بلال حسين الرفاعي.
+              جولة ميدانية مع مراسلي البرنامج بركات الزيود وزياد بشارات يستعرض خلالها رئيس القسم الفني بلال الرفاعي تاريخ قصر العبد الهلنستي (175 ق.م) الذي بناه الأمير هيركانوس من أسرة طوبيا العمونية، وأضخم كتل البناء الحجرية في المنطقة، ومنحوتات الأسود المتناظرة والبركة الاصطناعية وأعمال الترميم بالتعاون مع البعثة الفرنسية.
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.youtube.com/watch?v=MZ8KxMMAGDo" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://youtu.be/gvwaVasEyRU?si=I3MEEpTKTp-usL9S" target="_blank" rel="noopener" class="media-btn">
+              مرجع التقرير (YouTube) ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div>
+            <img src="images/tv.jpg" alt="تقرير قناة المملكة بانوراما المملكة السردية الأردنية مع بلال حسين الرفاعي في موقع سبيل الحوريات بعمّان" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/tv.jpg')" onerror="this.style.display='none'" />
+            <div class="media-source">قناة المملكة (AlMamlaka TV) • بانوراما المملكة — السردية الأردنية</div>
+            <h3 class="media-title">موقع سبيل الحوريات الأثري في العاصمة</h3>
+            <p class="media-desc">
+              تقرير ميداني ضمن «بانوراما المملكة — السردية الأردنية» على قناة المملكة، يتحدث فيه بلال حسين الرفاعي عن موقع سبيل الحوريات الذي بُني في القرن الثاني الميلادي ويعود إلى الفترة الرومانية باعتباره أحد أهم المعالم الأثرية في العاصمة.
+            </p>
+          </div>
+          <div class="media-footer">
+            <a href="https://www.facebook.com/share/v/1DnkvFNZCS/" target="_blank" rel="noopener" class="media-btn">
+              مرجع التقرير (Facebook) ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div>
+            <img src="images/castlenwejes.jpg" alt="ربط مباشر للتلفزيون الأردني برنامج يوم جديد مع مفتش الآثار بلال حسين الرفاعي من قصر نويجيس في طبربور" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/castlenwejes.jpg')" onerror="this.style.display='none'" />
+            <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
+            <h3 class="media-title">ربط مباشر من قصر نويجيس — طبربور</h3>
+            <p class="media-desc">
+              ربط مباشر من موقع ضريح وقصر النويجيس الأثري في طبربور، يوضح خلاله مفتش الآثار في مديرية آثار العاصمة بلال الحسين الرفاعي تاريخ الضريح الروماني العائد للنصف الثاني من القرن الثاني الميلادي، وقوانين الدفن خارج حدود مدينة فيلادلفيا، وتصميمه المربع وحجراته الأربع ومشاريع التأهيل المحيطة به.
+            </p>
+          </div>
+          <div class="media-footer">
+            <a href="https://youtu.be/MZ8KxMMAGDo?si=RyI6g4EjXKHl7sOw" target="_blank" rel="noopener" class="media-btn">
               مرجع التغطية (YouTube) ↗
             </a>
             <a href="https://www.facebook.com/share/v/1JKniDwMQr/" target="_blank" rel="noopener" class="media-btn secondary">
@@ -898,16 +921,31 @@
 
         <article class="media-card">
           <div>
-            <img src="images/jordantv.jpg" alt="لقاء تلفزيوني مع بلال حسين في موقع أثري" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/jordantv.jpg')" onerror="this.style.display='none'" />
-            <div class="media-source">قناة Amman TV • برنامج صباح الخير يا أردن</div>
-            <h3 class="media-title">قصر العبد في عراق الأمير</h3>
+            <img src="images/newday.jpg" alt="لقاء رئيس القسم الفني في مديرية آثار محافظة العاصمة بلال حسين عبر برنامج يوم جديد على التلفزيون الأردني خلال جولة في الباص السريع" class="media-thumb" width="400" height="175" loading="lazy" decoding="async" onclick="openLightbox('images/newday.jpg')" onerror="this.style.display='none'" />
+            <div class="media-source">التلفزيون الأردني • برنامج يوم جديد</div>
+            <h3 class="media-title">جولة في الباص السريع حول المواقع الأثرية في محافظة العاصمة</h3>
             <p class="media-desc">
-              تقرير ميداني يستعرض الأهمية التاريخية والمعمارية لقصر العبد الهلنستي (175 ق.م) الذي بناه الأمير هيركانوس من أسرة طوبيا، بمشاركة رئيس القسم الفني بلال حسين الرفاعي في التقرير.
+              لقاء مباشر عبر برنامج «يوم جديد» على التلفزيون الأردني خلال جولة في الباص السريع، يستعرض فيه رئيس القسم الفني في مديرية آثار محافظة العاصمة بلال حسين المواقع الأثرية وأهميتها ضمن محافظة العاصمة.
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.youtube.com/watch?v=gvwaVasEyRU" target="_blank" rel="noopener" class="media-btn">
-              مرجع التقرير (YouTube) ↗
+            <a href="https://www.facebook.com/share/v/1BpazCJrvS/" target="_blank" rel="noopener" class="media-btn">
+              مرجع التغطية (Facebook) ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div>
+            <div class="media-source">إذاعة الجامعة الأردنية (94.9 FM) • برنامج قصة مكان</div>
+            <h3 class="media-title">ضريح النويجيس الأثري في طبربور</h3>
+            <p class="media-desc">
+              لقاء إذاعي مفصل حول تاريخ ضريح النويجيس الروماني (القرن الثاني الميلادي) وارتباطه بمدينة فيلادلفيا وطرق الديكابولس، وهندسته المعمارية وجهود الحفاظ عليه، تحدّث خلاله رئيس القسم الفني بلال حسين الرفاعي.
+            </p>
+          </div>
+          <div class="media-footer">
+            <a href="https://www.youtube.com/watch?v=t1WjWqgmhrA" target="_blank" rel="noopener" class="media-btn">
+              مرجع اللقاء (YouTube) ↗
             </a>
           </div>
         </article>
