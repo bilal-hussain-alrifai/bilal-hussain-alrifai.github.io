@@ -60,6 +60,12 @@
     </video:video>
   </url>
   <url>
+    <loc>https://bilal-hussain-alrifai.github.io/cv.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bilal-hussain-alrifai.github.io/bilal-alrifai-cv.pdf</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
