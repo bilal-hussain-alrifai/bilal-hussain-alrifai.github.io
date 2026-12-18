@@ -6,10 +6,11 @@
   <title>بلال حسين الرفاعي (أبو كرم) | رئيس القسم الفني – مديرية آثار محافظة العاصمة</title>
   <meta name="description" content="بلال حسين الرفاعي (بلال عبد الغفور حسين الرفاعي – أبو كرم): رئيس القسم الفني في مديرية آثار العاصمة، عمّان. ملف تعريفي يضم سيرته ومشاريعه الأثرية وجوائزه ولقاءاته الإعلامية." />
   <meta name="author" content="مهند الخضور" />
-<link rel="canonical" href="https://bilal-hussain-alrifai.github.io/" />
+  <link rel="canonical" href="https://bilal-hussain-alrifai.github.io/" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="google-site-verification" content="8pkuNaWarQ9bhdLns8Hrkq9WYypRUMW0HW5rSvTjEZ4" />
-    <!-- Open Graph / Social Sharing -->
+
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="profile" />
   <meta property="profile:first_name" content="بلال" />
   <meta property="profile:last_name" content="الرفاعي" />
@@ -31,7 +32,6 @@
   <meta name="twitter:image" content="https://bilal-hussain-alrifai.github.io/images/abokaram.jpg" />
   <meta name="twitter:image:alt" content="بلال عبد الغفور حسين الرفاعي (أبو كرم)" />
 
-
   <!-- Preload LCP Hero Image -->
   <link rel="preload" as="image" href="images/bilalmain.jpg" fetchpriority="high" />
 
@@ -45,6 +45,7 @@
   </noscript>
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f2537'/><path d='M16 18h32v4H16zm4 4h24v4H20zm3 4h4v20h-4zm7 0h4v20h-4zm7 0h4v20h-4zm-11 20h22v4H20zm-4 4h32v4H16z' fill='%23d4a34b'/></svg>" />
+
   <!-- Structured Data: JSON-LD Schema -->
   <script type="application/ld+json">
 {
@@ -169,8 +170,8 @@
     "video": [
       {
         "@type": "VideoObject",
-        "name": "لقطة إنسانية تجمع بلال حسين الرفاعي بمهند الخضور",
-        "description": "فيديو يوثق لقاءً إنسانياً يجمع رئيس القسم الفني بلال حسين الرفاعي بابن أخته مهند الخضور.",
+        "name": "لقطة تجمع بلال حسين الرفاعي بمهند الخضور",
+        "description": "فيديو يوثق لقاءً يجمع رئيس القسم الفني بلال حسين الرفاعي بابن أخته مهند الخضور",
         "thumbnailUrl": "https://bilal-hussain-alrifai.github.io/images/bilalmain.jpg",
         "uploadDate": "2026-12-11T00:00:00+03:00",
         "contentUrl": "https://bilal-hussain-alrifai.github.io/videos/bilal-and-mohannad.mp4"
@@ -246,6 +247,11 @@
       margin: 0 auto;
       padding: 24px 16px 48px;
     }
+
+    /* Normalize figure & ul defaults */
+    figure.gallery-item,
+    figure.dual-photo-card { margin: 0; }
+    ul.tags { list-style: none; padding: 0; }
 
     /* Full-Width Lead Portrait */
     .lead-portrait-card {
@@ -455,6 +461,10 @@
     .item-desc {
       font-size: 0.94rem;
       color: var(--text-secondary);
+    }
+
+    .item-desc + .item-desc {
+      margin-top: 12px;
     }
 
     .item-meta {
@@ -714,6 +724,14 @@
       text-align-last: right;
     }
 
+    /* Focus outline for keyboard users */
+    .gallery-item:focus-visible,
+    .dual-photo-card:focus-visible,
+    .media-thumb:focus-visible {
+      outline: 3px solid var(--accent-gold);
+      outline-offset: 2px;
+    }
+
     @media (max-width: 768px) {
       .lead-portrait-card img {
         height: 280px;
@@ -754,26 +772,27 @@
           <h1>بلال حسين الرفاعي</h1>
           <div class="hero-role" dir="ltr" style="font-size:0.9rem; color:#f6d594; margin-bottom:6px;">Bilal Al-Rifai • Department of Antiquities of Jordan</div>
           <div class="hero-role">رئيس القسم الفني — مديرية آثار محافظة العاصمة • دائرة الآثار العامة</div>
-             <p class="hero-bio">
-             <strong style="color: #ffffff; font-weight: 800;">بلال عبد الغفور حسين الرفاعي</strong> <span style="color: #f6d594; font-weight: 700;">(أبو كرم)</span><br> باحث ومختص أردني في علم الآثار وتاريخ الحضارات العربية القديمة، تمتد مسيرته الميدانية منذ عام 2017 في الإشراف على المواقع الأثرية وصيانتها وتوثيقها، وحماية المعالم التاريخية، وإدارة عمليات الكشف والتنقيب، إلى جانب تدريب الكوادر الأكاديمية والمشاركات العلمية.
-            </p>
+          <p class="hero-bio">
+            <strong style="color: #ffffff; font-weight: 800;">بلال عبد الغفور حسين الرفاعي</strong> <span style="color: #f6d594; font-weight: 700;">(أبو كرم)</span><br> باحث ومختص أردني في علم الآثار وتاريخ الحضارات العربية القديمة، تمتد مسيرته الميدانية منذ عام 2017 في الإشراف على المواقع الأثرية وصيانتها وتوثيقها، وحماية المعالم التاريخية، وإدارة عمليات الكشف والتنقيب، إلى جانب تدريب الكوادر الأكاديمية والمشاركات العلمية.
+          </p>
           <div class="hero-actions">
-            <a href="https://www.facebook.com/Bilal.Hussain.Arch" target="_blank" rel="noopener" class="btn btn-gold">
+            <a href="https://www.facebook.com/Bilal.Hussain.Arch" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
               الصفحة الشخصية (Facebook) ↗
             </a>
             <a href="cv.html" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.35);">
               السيرة الذاتية التفصيلية
             </a>
-            <a href="bilal-alrifai-cv.pdf" target="_blank" rel="noopener" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.35);">
+            <a href="bilal-alrifai-cv.pdf" target="_blank" rel="noopener noreferrer" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.35);">
               السيرة الذاتية (CV - PDF) ↗
             </a>
-            <a href="https://www.wikidata.org/wiki/Q142558386" target="_blank" rel="noopener" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.35);">
+            <a href="https://www.wikidata.org/wiki/Q142558386" target="_blank" rel="noopener noreferrer" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.35);">
               ويكي داتا (Wikidata) ↗
             </a>
           </div>
         </div>
       </div>
     </header>
+
     <nav class="toc" aria-label="أقسام الصفحة">
       <a href="#about-person">إضاءة شخصية</a>
       <a href="#gallerySection">الصور والوثائق</a>
@@ -784,65 +803,111 @@
       <a href="#media">الأرشيف الإعلامي</a>
       <a href="cv.html">السيرة الذاتية الكاملة</a>
     </nav>
-<main>
+
+    <main>
+
     <!-- Human touch -->
     <section class="section-card biographical-note" id="about-person">
-      <h2 class="section-title">اضاءة شخصية</h2>
+      <h2 class="section-title">إضاءة شخصية</h2>
       <div class="item-list">
         <div class="item-box">
           <p class="item-desc">
-          الخال أبو كرم ليس معرفة عابرة بالنسبة لي، فهو خالي وصديقي معاً، عرفته منذ نعومة أظفارنا وبداياتنا الأولى، وجمعتنا أيام الدراسة سوياً. وما هذه الشهادة مبالغة أو مجاملة بدافع القرابة، بل هي انطباع واقعي تكوّن لديّ عبر سنوات طويلة من المعايشة والمتابعة عن قرب؛ فهو إنسان هادئ الطباع، متزن في كل تصرفاته، قريب من الناس ومحبوب بينهم أينما حلّ.
+            الخال أبو كرم ليس معرفة عابرة بالنسبة لي، فهو خالي وصديقي معاً، عرفته منذ نعومة أظفارنا وبداياتنا الأولى، وجمعتنا أيام الدراسة سوياً. وما هذه الشهادة مبالغة أو مجاملة بدافع القرابة، بل هي انطباع واقعي تكوّن لديّ عبر سنوات طويلة من المعايشة والمتابعة عن قرب؛ فهو إنسان هادئ الطباع، متزن في كل تصرفاته، قريب من الناس ومحبوب بينهم أينما حلّ.
           </p>
-          <p class="item-desc" style="margin-top:12px">
-          تلك المرحلة نفسها كشفت موهبته اللافتة في كرة القدم وحضوره المميز في الملعب، حتى تُوّج أفضل لاعب في المدرسة، وهو لقب لم يأتِ من فراغ بل كان انعكاساً لروح المنافسة والالتزام التي لازمته باكراً. وهذه الروح نفسها رافقته حين اختار دراسة الآثار في الجامعة، فانخرط فيها بكل جوارحه والتزم بتخصصه عن قناعة حقيقية لا عن صدفة، وظل محافظاً على هذا الشغف في كل محطة من مسيرته، فهو يحب عمله فعلاً ويحب ما فيه من إبداع وتجديد.
+          <p class="item-desc">
+            تلك المرحلة نفسها كشفت موهبته اللافتة في كرة القدم وحضوره المميز في الملعب، حتى تُوّج أفضل لاعب في المدرسة، وهو لقب لم يأتِ من فراغ بل كان انعكاساً لروح المنافسة والالتزام التي لازمته باكراً. وهذه الروح نفسها رافقته حين اختار دراسة الآثار في الجامعة، فانخرط فيها بكل جوارحه والتزم بتخصصه عن قناعة حقيقية لا عن صدفة، وظل محافظاً على هذا الشغف في كل محطة من مسيرته، فهو يحب عمله فعلاً ويحب ما فيه من إبداع وتجديد.
           </p>
-          <p class="item-desc" style="margin-top:12px">
-          ومع تقدّمه في العمر وتدرّجه في المسؤوليات، غلب على طابعه الحزم والجدية وروح القيادة في العمل، دون أن يتخلى يوماً عن هدوئه واتزانه وروحه الجماعية التي ميّزته منذ البداية، فجمع بذلك بين صرامة المسؤولية ودفء العلاقات الإنسانية، وهذا ما يجعله محل ثقة واحترام من يعمل معهم.
+          <p class="item-desc">
+            ومع تقدّمه في العمر وتدرّجه في المسؤوليات، غلب على طابعه الحزم والجدية وروح القيادة في العمل، دون أن يتخلى يوماً عن هدوئه واتزانه وروحه الجماعية التي ميّزته منذ البداية، فجمع بذلك بين صرامة المسؤولية ودفء العلاقات الإنسانية، وهذا ما يجعله محل ثقة واحترام من يعمل معهم.
           </p>
+
           <div class="byline-stamp">
-            بقلم ورصد: <a href="https://www.mohannad-alkhdoor.org/p/blog-page.html" target="_blank" rel="noopener" class="byline-link">مهند الخضور ↗</a>
+            بقلم ورصد: <a href="https://www.mohannad-alkhdoor.org/p/blog-page.html" target="_blank" rel="noopener noreferrer" class="byline-link">مهند الخضور ↗</a>
           </div>
-    
-       <video controls preload="none" playsinline poster="images/mohanadandbilal.jpg" style="width:100%;max-width:480px;border-radius:8px;margin-top:14px;background:#000" aria-label="فيديو: لقطة تجمع بلال حسين الرفاعي بمهند الخضور">
+
+          <video controls preload="none" playsinline poster="images/mohanadandbilal.jpg" style="width:100%;max-width:480px;border-radius:8px;margin-top:14px;background:#000" aria-label="فيديو: لقطة تجمع بلال حسين الرفاعي بمهند الخضور">
             <source src="videos/bilal-and-mohannad.mp4" type="video/mp4" />
           </video>
           <div class="byline-stamp" style="margin-top:6px; font-weight:400; color:var(--text-secondary)">لقطة تجمع أبو كرم بابن أخته مهند الخضور</div>
         </div>
-      
+      </div>
     </section>
 
     <!-- Photo & Document Gallery -->
     <section class="section-card" id="gallerySection">
       <h2 class="section-title">أرشيف الصور والوثائق</h2>
       <div class="gallery-grid">
-        <div class="gallery-item" onclick="openLightbox('images/office.jpg')">
-          <img src="images/office.jpg" alt="مكتب رئيس القسم الفني بلال حسين" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">في مكتبه — مديرية آثار العاصمة</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/award-2023.jpg')">
-          <img src="images/award-2023.jpg" alt="تكريم مشاريع دائرة الآثار العامة 2023" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">تكريم مشاريع الدائرة (2023)</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/wadirum.jpg')">
-          <img src="images/wadirum.jpg" alt="بلال حسين في جولة ميدانية في وادي رم" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">جولة ميدانية في وادي رم</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/thanks-letter.jpg')">
-          <img src="images/thanks-letter.jpg" alt="كتاب شكر وتقدير من دائرة الآثار العامة" width="420" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">وثيقة كتاب الشكر الرسمي من مدير عام الدائرة (2024)</div>
-        </div>
-            <div class="gallery-item" onclick="openLightbox('images/field-tour-archaeological-site.jpg')">
-          <img src="images/field-tour-archaeological-site.jpg" alt="بلال حسين الرفاعي في موقع قصر الطوبة الأثري بلواء الجيزة" width="1200" height="1600" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">قصر الطوبة — لواء الجيزة</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/nuwaijisroof.jpg')">
-          <img src="images/nuwaijisroof.jpg" alt="بلال حسين الرفاعي على سطح ضريح النويجيس الأثري في طبربور" width="1200" height="1600" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">سطح ضريح النويجيس</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/bilal-with-son.jpg')">
-              <img src="images/bilal-with-son.jpg" alt="بلال حسين الرفاعي مع ابنه" width="320" height="225" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-              <div class="gallery-caption">مع ابنه كرم</div>
-            </div>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/office.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/office.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: في مكتبه — مديرية آثار العاصمة">
+          <img src="images/office.jpg" alt="مكتب رئيس القسم الفني بلال حسين"
+               width="420" height="225" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">في مكتبه — مديرية آثار العاصمة</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/award-2023.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/award-2023.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: تكريم مشاريع الدائرة 2023">
+          <img src="images/award-2023.jpg" alt="تكريم مشاريع دائرة الآثار العامة 2023"
+               width="420" height="225" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">تكريم مشاريع الدائرة (2023)</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/wadirum.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/wadirum.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: جولة ميدانية في وادي رم">
+          <img src="images/wadirum.jpg" alt="بلال حسين في جولة ميدانية في وادي رم"
+               width="420" height="225" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">جولة ميدانية في وادي رم</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/thanks-letter.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/thanks-letter.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: وثيقة كتاب الشكر الرسمي من مدير عام الدائرة 2024">
+          <img src="images/thanks-letter.jpg" alt="كتاب شكر وتقدير من دائرة الآثار العامة"
+               width="420" height="225" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">وثيقة كتاب الشكر الرسمي من مدير عام الدائرة (2024)</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/field-tour-archaeological-site.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/field-tour-archaeological-site.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: قصر الطوبة — لواء الجيزة">
+          <img src="images/field-tour-archaeological-site.jpg" alt="بلال حسين الرفاعي في موقع قصر الطوبة الأثري بلواء الجيزة"
+               width="1200" height="1600" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">قصر الطوبة — لواء الجيزة</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/nuwaijisroof.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/nuwaijisroof.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: سطح ضريح النويجيس">
+          <img src="images/nuwaijisroof.jpg" alt="بلال حسين الرفاعي على سطح ضريح النويجيس الأثري في طبربور"
+               width="1200" height="1600" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">سطح ضريح النويجيس</figcaption>
+        </figure>
+
+        <figure class="gallery-item" tabindex="0" role="button"
+                onclick="openLightbox('images/bilal-with-son.jpg')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/bilal-with-son.jpg');event.preventDefault();}"
+                aria-label="عرض صورة: بلال حسين الرفاعي مع ابنه كرم">
+          <img src="images/bilal-with-son.jpg" alt="بلال حسين الرفاعي مع ابنه كرم"
+               width="320" height="225" loading="lazy" decoding="async"
+               onerror="this.parentElement.style.display='none'" />
+          <figcaption class="gallery-caption">مع ابنه كرم</figcaption>
+        </figure>
+
       </div>
     </section>
 
@@ -850,16 +915,17 @@
     <section class="section-card" id="career">
       <h2 class="section-title">السجل المهني والمشاريع الميدانية</h2>
       <div class="item-list">
-        <div class="item-box">
+
+        <article class="item-box">
           <h3 class="item-title">رئيس القسم الفني — مديرية آثار العاصمة</h3>
           <div class="item-sub">دائرة الآثار العامة الأردنية (Department of Antiquities of Jordan)</div>
           <p class="item-desc">
             الإشراف الفني والميداني على أكثر من 1,700 موقعاً أثرياً مسجلاً في العاصمة عمّان، ومتابعة أعمال الصيانة والترميم والتوثيق، وتقييم المشاريع الإنشائية والعمرانية لحماية التراث الأثري.
           </p>
           <span class="item-meta">3 ديسمبر 2017 – مستمر حتى الآن • عمّان</span>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">مشروع تأهيل وتطوير المسار السياحي للسفح الجنوبي — موقع جبل القلعة</h3>
           <div class="item-sub">مشرف المشروع الميداني — مديرية آثار العاصمة</div>
           <p class="item-desc">
@@ -868,18 +934,28 @@
           <span class="item-meta">2022 – 2023 • عمّان – جبل القلعة</span>
           <p class="item-desc" style="margin-top:12px">جولة ميدانية في موقع المشروع مع معالي وزير السياحة والآثار الدكتور عماد حجازين.</p>
           <div class="gallery-grid" style="margin-top:12px">
-        <div class="gallery-item" onclick="openLightbox('images/hijazinoverlook.jpg')">
-          <img src="images/hijazinoverlook.jpg" alt="معالي وزير السياحة والآثار الدكتور عماد حجازين في جولة ميدانية بمشروع تأهيل السفح الجنوبي لجبل القلعة" width="1600" height="1066" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">جولة ميدانية مع معالي وزير السياحة والآثار الدكتور عماد حجازين</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/slopeteam.jpg')">
-          <img src="images/slopeteam.jpg" alt="كادر مشروع تأهيل وتطوير المسار السياحي للسفح الجنوبي في موقع جبل القلعة" width="1600" height="1066" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">مع كادر مشروع تأهيل وتطوير المسار السياحي للسفح الجنوبي في موقع جبل القلعة</div>
-        </div>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/hijazinoverlook.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/hijazinoverlook.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: جولة ميدانية مع وزير السياحة والآثار">
+              <img src="images/hijazinoverlook.jpg" alt="معالي وزير السياحة والآثار الدكتور عماد حجازين في جولة ميدانية بمشروع تأهيل السفح الجنوبي لجبل القلعة"
+                   width="1600" height="1066" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">جولة ميدانية مع معالي وزير السياحة والآثار الدكتور عماد حجازين</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/slopeteam.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/slopeteam.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: كادر مشروع تأهيل السفح الجنوبي في جبل القلعة">
+              <img src="images/slopeteam.jpg" alt="كادر مشروع تأهيل وتطوير المسار السياحي للسفح الجنوبي في موقع جبل القلعة"
+                   width="1600" height="1066" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">مع كادر مشروع تأهيل وتطوير المسار السياحي للسفح الجنوبي في موقع جبل القلعة</figcaption>
+            </figure>
           </div>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">الشرح الميداني ومرافقة الوفود العلمية والرسمية — موقع جبل القلعة</h3>
           <div class="item-sub">رئيس القسم الفني — مديرية آثار العاصمة • دائرة الآثار العامة</div>
           <p class="item-desc">
@@ -887,27 +963,37 @@
           </p>
           <span class="item-meta">مرافقة علمية وبروتوكولية • موقع جبل القلعة – عمّان</span>
           <div class="dual-photos">
-            <div class="dual-photo-card" onclick="openLightbox('images/bilal with zahi hawas.jpg')">
-              <img src="images/bilal with zahi hawas.jpg" alt="رئيس القسم الفني بلال الرفاعي يقدم شرحاً ميدانياً لعالم الآثار البروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة في جبل القلعة" width="420" height="220" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-              <div class="dual-photo-cap">تقديم الشرح العلمي والمعماري للبروفيسور زاهي حواس والوفد الرسمي</div>
-            </div>
-            <div class="dual-photo-card" onclick="openLightbox('images/with hawas 2.jpg')">
-              <img src="images/with hawas 2.jpg" alt="مرافقة علمية في موقع جبل القلعة تجمع بلال الرفاعي بالبروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة" width="420" height="220" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-              <div class="dual-photo-cap">مرافقة البروفيسور زاهي حواس ووزيرة السياحة ومدير عام الآثار في أرجاء الموقع</div>
-            </div>
+            <figure class="dual-photo-card" tabindex="0" role="button"
+                    onclick="openLightbox('images/bilal with zahi hawas.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/bilal with zahi hawas.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: تقديم الشرح العلمي للبروفيسور زاهي حواس">
+              <img src="images/bilal with zahi hawas.jpg" alt="رئيس القسم الفني بلال الرفاعي يقدم شرحاً ميدانياً لعالم الآثار البروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة في جبل القلعة"
+                   width="420" height="220" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="dual-photo-cap">تقديم الشرح العلمي والمعماري للبروفيسور زاهي حواس والوفد الرسمي</figcaption>
+            </figure>
+            <figure class="dual-photo-card" tabindex="0" role="button"
+                    onclick="openLightbox('images/with hawas 2.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/with hawas 2.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: مرافقة البروفيسور زاهي حواس في الموقع">
+              <img src="images/with hawas 2.jpg" alt="مرافقة علمية في موقع جبل القلعة تجمع بلال الرفاعي بالبروفيسور زاهي حواس ووزيرة السياحة والآثار ومدير عام دائرة الآثار العامة"
+                   width="420" height="220" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="dual-photo-cap">مرافقة البروفيسور زاهي حواس ووزيرة السياحة ومدير عام الآثار في أرجاء الموقع</figcaption>
+            </figure>
           </div>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">مشروع التنقيب الأثري الإنقاذي في وسط البلد (الحمّام الروماني)</h3>
           <div class="item-sub">الإشراف الميداني والتوثيق الأثري — مديرية آثار العاصمة</div>
           <p class="item-desc">
- الإشراف والتنفيذ لمشروع التنقيب الانقاذي الذي نفذته كوادر مديرية آثار العاصمة  تحت إدارة عاصم عصفور لبقايا الحمام الروماني في وسط البلد أواخر 2020 إضافة لأعمال تدعيم وتغطية هذه البقايا
-</p>
+            الإشراف والتنفيذ لمشروع التنقيب الإنقاذي الذي نفذته كوادر مديرية آثار العاصمة تحت إدارة عاصم عصفور لبقايا الحمام الروماني في وسط البلد أواخر 2020، إضافة لأعمال تدعيم وتغطية هذه البقايا.
+          </p>
           <span class="item-meta">أواخر 2020 • وسط البلد – عمّان</span>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">مشروع تنقيبات تل السخنة الأثري — الزرقاء</h3>
           <div class="item-sub">مشرف تنقيبات ميداني — قسم الآثار • الجامعة الأردنية (The University of Jordan)</div>
           <p class="item-desc">
@@ -915,33 +1001,35 @@
           </p>
           <span class="item-meta">المواسم: 2009، 2011، 2012، 2013، 2021، 2022 • تل السخنة – الزرقاء</span>
           <div>
-            <a href="https://www.facebook.com/share/v/1EF9JJ95LF/" target="_blank" rel="noopener" class="link-pill">
+            <a href="https://www.facebook.com/share/v/1EF9JJ95LF/" target="_blank" rel="noopener noreferrer" class="link-pill">
               🎥 توثيق ميداني من موقع تل السخنة برفقة د. نبيل علي (Facebook) ↗
             </a>
           </div>
-        </div>
+        </article>
+
       </div>
-      <div class="tags">
-        <span class="tag">علم الآثار</span>
-        <span class="tag">دائرة الآثار العامة الأردنية</span>
-        <span class="tag">مديرية آثار العاصمة</span>
-        <span class="tag">مفتش آثار</span>
-        <span class="tag">آثار الحضارات العربية القديمة</span>
-        <span class="tag">التنقيب الأثري الإنقاذي</span>
-        <span class="tag">المسح الأثري والتوثيق</span>
-        <span class="tag">صيانة المعالم التاريخية</span>
-        <span class="tag">تأهيل المواقع الأثرية</span>
-        <span class="tag">آثار عمّان (فيلادلفيا)</span>
-        <span class="tag">جبل القلعة</span>
-        <span class="tag">النقوش العربية القديمة</span>
-        <span class="tag">التراث الثقافي الأردني</span>
-      </div>
+      <ul class="tags" role="list">
+        <li class="tag">علم الآثار</li>
+        <li class="tag">دائرة الآثار العامة الأردنية</li>
+        <li class="tag">مديرية آثار العاصمة</li>
+        <li class="tag">مفتش آثار</li>
+        <li class="tag">آثار الحضارات العربية القديمة</li>
+        <li class="tag">التنقيب الأثري الإنقاذي</li>
+        <li class="tag">المسح الأثري والتوثيق</li>
+        <li class="tag">صيانة المعالم التاريخية</li>
+        <li class="tag">تأهيل المواقع الأثرية</li>
+        <li class="tag">آثار عمّان (فيلادلفيا)</li>
+        <li class="tag">جبل القلعة</li>
+        <li class="tag">النقوش العربية القديمة</li>
+        <li class="tag">التراث الثقافي الأردني</li>
+      </ul>
     </section>
 
     <section class="section-card" id="academic">
       <h2 class="section-title">المشاركات العلمية والعمل الميداني الأكاديمي</h2>
       <div class="item-list">
-        <div class="item-box">
+
+        <article class="item-box">
           <h3 class="item-title">محاضرة «الحفريات الإنقاذية وأسس التوثيق الأثري» — كلية الآثار والسياحة، الجامعة الأردنية</h3>
           <div class="item-sub">بدعوة من الدكتور يزن أبو الحسن — مساق صيانة وترميم الآثار الفخارية والزجاجية</div>
           <p class="item-desc">
@@ -949,27 +1037,42 @@
           </p>
           <span class="item-meta">محاضرة أكاديمية • كلية الآثار والسياحة – الجامعة الأردنية</span>
           <div class="gallery-grid" style="margin-top:12px;">
-            <div class="gallery-item" onclick="openLightbox('images/ju-rescue-excavation-lecture-slide.jpg')">
-              <img src="images/ju-rescue-excavation-lecture-slide.jpg" alt="بلال حسين الرفاعي يقدم محاضرة الحفريات الإنقاذية وأسس التوثيق الأثري أمام شاشة العرض في كلية الآثار والسياحة بالجامعة الأردنية" width="1600" height="900" loading="lazy" decoding="async" style="object-position:center 35%;" onerror="this.parentElement.style.display='none'" />
-              <div class="gallery-caption">جانب من المحاضرة وشريحة «ما هي الحفريات الإنقاذية؟» — الجامعة الأردنية</div>
-            </div>
-            <div class="gallery-item" onclick="openLightbox('images/ju-rescue-excavation-lecture-bilal.jpg')">
-              <img src="images/ju-rescue-excavation-lecture-bilal.jpg" alt="بلال حسين الرفاعي خلال تقديم الشرح في محاضرة الحفريات الإنقاذية وأسس التوثيق الأثري بكلية الآثار والسياحة في الجامعة الأردنية" width="1200" height="1600" loading="lazy" decoding="async" style="object-position:center 25%;" onerror="this.parentElement.style.display='none'" />
-              <div class="gallery-caption">خلال شرح منهجيات التوثيق الأثري للطلبة</div>
-            </div>
-            <div class="gallery-item" onclick="openLightbox('images/ju-pottery-glass-lecture-thanks.jpg')">
-              <img src="images/ju-pottery-glass-lecture-thanks.jpg" alt="شهادة شكر وتقدير من كلية الآثار والسياحة بالجامعة الأردنية لبلال حسين الرفاعي" width="1500" height="1060" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-              <div class="gallery-caption">شهادة شكر وتقدير من كلية الآثار والسياحة — الجامعة الأردنية</div>
-            </div>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ju-rescue-excavation-lecture-slide.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ju-rescue-excavation-lecture-slide.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: جانب من المحاضرة وشريحة ما هي الحفريات الإنقاذية">
+              <img src="images/ju-rescue-excavation-lecture-slide.jpg" alt="بلال حسين الرفاعي يقدم محاضرة الحفريات الإنقاذية وأسس التوثيق الأثري أمام شاشة العرض في كلية الآثار والسياحة بالجامعة الأردنية"
+                   width="1600" height="900" loading="lazy" decoding="async" style="object-position:center 35%;"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">جانب من المحاضرة وشريحة «ما هي الحفريات الإنقاذية؟» — الجامعة الأردنية</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ju-rescue-excavation-lecture-bilal.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ju-rescue-excavation-lecture-bilal.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: خلال شرح منهجيات التوثيق الأثري للطلبة">
+              <img src="images/ju-rescue-excavation-lecture-bilal.jpg" alt="بلال حسين الرفاعي خلال تقديم الشرح في محاضرة الحفريات الإنقاذية وأسس التوثيق الأثري بكلية الآثار والسياحة في الجامعة الأردنية"
+                   width="1200" height="1600" loading="lazy" decoding="async" style="object-position:center 25%;"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">خلال شرح منهجيات التوثيق الأثري للطلبة</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ju-pottery-glass-lecture-thanks.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ju-pottery-glass-lecture-thanks.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: شهادة شكر وتقدير من الجامعة الأردنية">
+              <img src="images/ju-pottery-glass-lecture-thanks.jpg" alt="شهادة شكر وتقدير من كلية الآثار والسياحة بالجامعة الأردنية لبلال حسين الرفاعي"
+                   width="1500" height="1060" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">شهادة شكر وتقدير من كلية الآثار والسياحة — الجامعة الأردنية</figcaption>
+            </figure>
           </div>
           <div>
-            <a href="https://www.facebook.com/share/p/1CtjtLMHit/" target="_blank" rel="noopener" class="link-pill">
+            <a href="https://www.facebook.com/share/p/1CtjtLMHit/" target="_blank" rel="noopener noreferrer" class="link-pill">
               📰 الخبر الكامل (Facebook) ↗
             </a>
           </div>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">المؤتمر الدولي السادس عشر حول تاريخ وآثار الأردن (ICHAJ 16) — أثينا، اليونان</h3>
           <div class="item-sub">الجامعة الوطنية والكابوديسترية في أثينا • 22–26 أيلول/سبتمبر 2025</div>
           <p class="item-desc">
@@ -977,45 +1080,80 @@
           </p>
           <span class="item-meta">ICHAJ 16 • أثينا – اليونان</span>
           <div class="gallery-grid" style="margin-top:12px">
-        <div class="gallery-item" onclick="openLightbox('images/ichaj16-athens-2025.jpg')">
-          <img src="images/ichaj16-athens-2025.jpg" alt="بلال عبد الغفور حسين الرفاعي أمام لوحة المؤتمر الدولي السادس عشر حول تاريخ وآثار الأردن ICHAJ 16 في أثينا 2025" width="1018" height="1280" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">أمام لوحة المؤتمر الدولي ICHAJ 16 — أثينا 2025</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/ichaj16-wadi-salma-presentation.jpg')">
-          <img src="images/ichaj16-wadi-salma-presentation.jpg" alt="بلال حسين الرفاعي يعرض ورقة تأهيل مواقع النقوش في الأردن سياحياً (وادي سلمى حالة دراسية) في مؤتمر ICHAJ 16 بأثينا" width="1200" height="1600" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">عرض الورقة العلمية عن مواقع النقوش في وادي سلمى</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/ichaj16-inscriptions-maps-slide.jpg')">
-          <img src="images/ichaj16-inscriptions-maps-slide.jpg" alt="شريحة خرائط مواقع انتشار النقوش اليونانية والآرامية في الأردن ضمن ورقة بلال حسين الرفاعي في مؤتمر ICHAJ 16" width="1200" height="1600" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">مواقع انتشار النقوش اليونانية والآرامية في الأردن (من شريحة العرض)</div>
-        </div>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ichaj16-athens-2025.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ichaj16-athens-2025.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: أمام لوحة المؤتمر الدولي ICHAJ 16 — أثينا 2025">
+              <img src="images/ichaj16-athens-2025.jpg" alt="بلال عبد الغفور حسين الرفاعي أمام لوحة المؤتمر الدولي السادس عشر حول تاريخ وآثار الأردن ICHAJ 16 في أثينا 2025"
+                   width="1018" height="1280" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">أمام لوحة المؤتمر الدولي ICHAJ 16 — أثينا 2025</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ichaj16-wadi-salma-presentation.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ichaj16-wadi-salma-presentation.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: عرض الورقة العلمية عن مواقع النقوش في وادي سلمى">
+              <img src="images/ichaj16-wadi-salma-presentation.jpg" alt="بلال حسين الرفاعي يعرض ورقة تأهيل مواقع النقوش في الأردن سياحياً (وادي سلمى حالة دراسية) في مؤتمر ICHAJ 16 بأثينا"
+                   width="1200" height="1600" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">عرض الورقة العلمية عن مواقع النقوش في وادي سلمى</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ichaj16-inscriptions-maps-slide.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ichaj16-inscriptions-maps-slide.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: خرائط مواقع النقوش اليونانية والآرامية في الأردن">
+              <img src="images/ichaj16-inscriptions-maps-slide.jpg" alt="شريحة خرائط مواقع انتشار النقوش اليونانية والآرامية في الأردن ضمن ورقة بلال حسين الرفاعي في مؤتمر ICHAJ 16"
+                   width="1200" height="1600" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">مواقع انتشار النقوش اليونانية والآرامية في الأردن (من شريحة العرض)</figcaption>
+            </figure>
           </div>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">اكتشاف الكنيسة الأكبر ضمن محافظة العاصمة (كاتدرائية أومينوس)</h3>
           <div class="item-sub">الجبيهة – شمال عمّان</div>
           <p class="item-desc">
-            الإشراف الميداني على أعمال التنقيب الانقاذي الذي نفذته كوادر مديرية آثار العاصمة في موقع مقام عبدالرحمن بن عوف /الجبيهة تحت إدارة عاصم عصفور (2023)، عطا الله الرواحنة (2024) والتي كشفت عن أكبر كاتدرائية كنسية ضمن حدود العاصمة عمان
+            الإشراف الميداني على أعمال التنقيب الإنقاذي الذي نفذته كوادر مديرية آثار العاصمة في موقع مقام عبد الرحمن بن عوف/الجبيهة تحت إدارة عاصم عصفور (2023)، عطا الله الرواحنة (2024)، والتي كشفت عن أكبر كاتدرائية كنسية ضمن حدود العاصمة عمّان.
           </p>
           <span class="item-meta">الجبيهة – شمال عمّان</span>
           <div class="gallery-grid" style="margin-top:12px">
-        <div class="gallery-item" onclick="openLightbox('images/maqam-abdulrahman-bin-awf-burial-excavation.jpg')">
-          <img src="images/maqam-abdulrahman-bin-awf-burial-excavation.jpg" alt="توثيق ميداني لتنقيب أحد المدافن في كنيسة أومينوس المكتشفة حديثاً في موقع مقام عبد الرحمن بن عوف بالجبيهة شمال عمّان" width="1600" height="1200" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">التنقيب في أحد المدافن — كنيسة أومينوس، الجبيهة</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/minister-hijazin-southern-slope-group.jpg')">
-          <img src="images/minister-hijazin-southern-slope-group.jpg" alt="صورة من زيارة البروفيسور زيدان كفافي كنيسة أومينوس بعد اكتشافها" width="1600" height="1066" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">صورة من زيارة البروفيسور زيدان كفافي الكنيسة بعد اكتشافها</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/omeinos-cathedral-aerial-view.jpg')">
-          <img src="images/omeinos-cathedral-aerial-view.jpg" alt="صورة جوية لموقع كاتدرائية أومينوس المكتشفة في الجبيهة شمال عمّان" width="1600" height="1066" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">صورة جوية لموقع كاتدرائية أومينوس</div>
-        </div>
-        <div class="gallery-item" onclick="openLightbox('images/omeinosview.jpg')">
-          <img src="images/omeinosview.jpg" alt="بلال حسين الرفاعي في إطلالة ميدانية على موقع كنيسة أومينوس / مقام عبد الرحمن بن عوف" width="1200" height="1200" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">إطلالة ميدانية على موقع الحفرية</div>
-        </div>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/maqam-abdulrahman-bin-awf-burial-excavation.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/maqam-abdulrahman-bin-awf-burial-excavation.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: التنقيب في أحد المدافن — كنيسة أومينوس">
+              <img src="images/maqam-abdulrahman-bin-awf-burial-excavation.jpg" alt="توثيق ميداني لتنقيب أحد المدافن في كنيسة أومينوس المكتشفة حديثاً في موقع مقام عبد الرحمن بن عوف بالجبيهة شمال عمّان"
+                   width="1600" height="1200" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">التنقيب في أحد المدافن — كنيسة أومينوس، الجبيهة</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/minister-hijazin-southern-slope-group.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/minister-hijazin-southern-slope-group.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: زيارة البروفيسور زيدان كفافي للكنيسة بعد اكتشافها">
+              <img src="images/minister-hijazin-southern-slope-group.jpg" alt="صورة من زيارة البروفيسور زيدان كفافي كنيسة أومينوس بعد اكتشافها"
+                   width="1600" height="1066" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">صورة من زيارة البروفيسور زيدان كفافي الكنيسة بعد اكتشافها</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/omeinos-cathedral-aerial-view.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/omeinos-cathedral-aerial-view.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: صورة جوية لموقع كاتدرائية أومينوس">
+              <img src="images/omeinos-cathedral-aerial-view.jpg" alt="صورة جوية لموقع كاتدرائية أومينوس المكتشفة في الجبيهة شمال عمّان"
+                   width="1600" height="1066" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">صورة جوية لموقع كاتدرائية أومينوس</figcaption>
+            </figure>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/omeinosview.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/omeinosview.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: إطلالة ميدانية على موقع الحفرية">
+              <img src="images/omeinosview.jpg" alt="بلال حسين الرفاعي في إطلالة ميدانية على موقع كنيسة أومينوس / مقام عبد الرحمن بن عوف"
+                   width="1200" height="1200" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">إطلالة ميدانية على موقع الحفرية</figcaption>
+            </figure>
           </div>
           <video controls preload="none" playsinline poster="images/omeinos-cathedral-aerial-view.jpg" aria-label="فيديو: الكشف عن كاتدرائية أومينوس في موقع مقام عبد الرحمن بن عوف بالجبيهة" style="width:100%;max-width:520px;border-radius:8px;margin-top:12px;background:#000">
             <source src="videos/omeinos-cathedral-discovery.mp4" type="video/mp4" />
@@ -1023,9 +1161,9 @@
           <video controls preload="none" playsinline poster="images/maqam-burial-excavation-poster.jpg" aria-label="فيديو: بلال حسين الرفاعي أثناء التنقيب في أحد المدافن بكنيسة أومينوس في الجبيهة" style="width:100%;max-width:520px;border-radius:8px;margin-top:12px;background:#000">
             <source src="videos/maqam-burial-excavation.mp4" type="video/mp4" />
           </video>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">مراقبة وتوجيه الطلاب في الحفرية التدريبية لطلبة الآثار بإشراف د. نبيل علي — عين البيضاء/ياجوز 2026</h3>
           <div class="item-sub">قسم الآثار — الجامعة الأردنية (The University of Jordan)</div>
           <p class="item-desc">
@@ -1033,15 +1171,21 @@
           </p>
           <span class="item-meta">موسم 2026 • عين البيضاء/ياجوز</span>
           <div class="gallery-grid" style="margin-top:12px">
-        <div class="gallery-item" onclick="openLightbox('images/ain-albayda-yajouz-training-excavation.jpg')">
-          <img src="images/ain-albayda-yajouz-training-excavation.jpg" alt="بلال حسين الرفاعي يشرف على طلاب قسم الآثار من الجامعة الأردنية في الحفرية التدريبية في موقع عين البيضاء/ياجوز 2026" width="1600" height="1200" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
-          <div class="gallery-caption">الإشراف على طلاب قسم الآثار في الحفرية التدريبية — 2026</div>
-        </div>
+            <figure class="gallery-item" tabindex="0" role="button"
+                    onclick="openLightbox('images/ain-albayda-yajouz-training-excavation.jpg')"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){openLightbox('images/ain-albayda-yajouz-training-excavation.jpg');event.preventDefault();}"
+                    aria-label="عرض صورة: الإشراف على طلاب قسم الآثار في الحفرية التدريبية — 2026">
+              <img src="images/ain-albayda-yajouz-training-excavation.jpg" alt="بلال حسين الرفاعي يشرف على طلاب قسم الآثار من الجامعة الأردنية في الحفرية التدريبية في موقع عين البيضاء/ياجوز 2026"
+                   width="1600" height="1200" loading="lazy" decoding="async"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption class="gallery-caption">الإشراف على طلاب قسم الآثار في الحفرية التدريبية — 2026</figcaption>
+            </figure>
           </div>
           <video controls preload="none" playsinline poster="images/ain-albayda-yajouz-training-poster.jpg" aria-label="فيديو: بلال حسين الرفاعي مع طلاب قسم الآثار في الحفرية التدريبية بموقع عين البيضاء/ياجوز" style="width:100%;max-width:520px;border-radius:8px;margin-top:12px;background:#000">
             <source src="videos/ain-albayda-yajouz-training.mp4" type="video/mp4" />
           </video>
-        </div>
+        </article>
+
       </div>
     </section>
 
@@ -1049,19 +1193,19 @@
     <section class="section-card" id="awards">
       <h2 class="section-title">الجوائز والتكريمات الرسمية</h2>
       <div class="item-list">
-        <div class="award-box">
+        <article class="award-box">
           <h3 class="item-title">تكريم مشاريع دائرة الآثار العامة (2022 و 2023)</h3>
           <p class="item-desc">
             نال <strong>مشروع تأهيل السفح الجنوبي لموقع جبل القلعة</strong> بإشراف رئيس القسم الفني بلال حسين تكريماً ضمن مشاريع دائرة الآثار العامة للعامين 2022 و 2023.
           </p>
-        </div>
+        </article>
 
-        <div class="award-box">
+        <article class="award-box">
           <h3 class="item-title">كتاب شكر وتقدير رسمي من مدير عام دائرة الآثار العامة</h3>
           <p class="item-desc">
             كتاب رسمي صادر عن عطوفة مدير عام دائرة الآثار العامة <strong>أ.د. فادي عبد الله بلعاوي</strong> (الرقم: 121112، التاريخ: 2024/01/09) تقديراً للجهود المميزة والمبذولة في المشاريع المنفذة بمديرية آثار العاصمة.
           </p>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -1069,22 +1213,22 @@
     <section class="section-card" id="education">
       <h2 class="section-title">المؤهلات العلمية</h2>
       <div class="item-list">
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">ماجستير في آثار الحضارات العربية القديمة</h3>
           <div class="item-sub">الجامعة الهاشمية (Hashemite University) — الزرقاء، الأردن</div>
           <span class="item-meta">15 سبتمبر 2011 – 3 يونيو 2015</span>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">بكالوريوس في علم الآثار</h3>
           <div class="item-sub">الجامعة الأردنية (The University of Jordan) — عمّان، الأردن</div>
           <span class="item-meta">دفعة 2009</span>
-        </div>
+        </article>
 
-        <div class="item-box">
+        <article class="item-box">
           <h3 class="item-title">الدراسة الثانوية</h3>
           <div class="item-sub">كلية الحسين الثانوية للبنين — عمّان، الأردن</div>
-        </div>
+        </article>
       </div>
     </section>
 
@@ -1103,7 +1247,7 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.facebook.com/share/v/1L9cGoFQh1/" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://www.facebook.com/share/v/1L9cGoFQh1/" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع اللقاء (Facebook) ↗
             </a>
           </div>
@@ -1119,7 +1263,7 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://youtu.be/gvwaVasEyRU?si=I3MEEpTKTp-usL9S" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://youtu.be/gvwaVasEyRU?si=I3MEEpTKTp-usL9S" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع التقرير (YouTube) ↗
             </a>
           </div>
@@ -1135,7 +1279,7 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.facebook.com/share/v/1DnkvFNZCS/" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://www.facebook.com/share/v/1DnkvFNZCS/" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع التقرير (Facebook) ↗
             </a>
           </div>
@@ -1151,10 +1295,10 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://youtu.be/MZ8KxMMAGDo?si=RyI6g4EjXKHl7sOw" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://youtu.be/MZ8KxMMAGDo?si=RyI6g4EjXKHl7sOw" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع التغطية (YouTube) ↗
             </a>
-            <a href="https://www.facebook.com/share/v/1JKniDwMQr/" target="_blank" rel="noopener" class="media-btn secondary">
+            <a href="https://www.facebook.com/share/v/1JKniDwMQr/" target="_blank" rel="noopener noreferrer" class="media-btn secondary">
               نسخة الأرشيف (Facebook) ↗
             </a>
           </div>
@@ -1170,7 +1314,7 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.facebook.com/share/v/1BpazCJrvS/" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://www.facebook.com/share/v/1BpazCJrvS/" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع التغطية (Facebook) ↗
             </a>
           </div>
@@ -1185,7 +1329,7 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://www.youtube.com/watch?v=t1WjWqgmhrA" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://www.youtube.com/watch?v=t1WjWqgmhrA" target="_blank" rel="noopener noreferrer" class="media-btn">
               مرجع اللقاء (YouTube) ↗
             </a>
           </div>
@@ -1200,10 +1344,10 @@
             </p>
           </div>
           <div class="media-footer">
-            <a href="https://royanews.tv/news/233218" target="_blank" rel="noopener" class="media-btn">
+            <a href="https://royanews.tv/news/233218" target="_blank" rel="noopener noreferrer" class="media-btn">
               الخبر (رؤيا) ↗
             </a>
-            <a href="https://www.facebook.com/share/v/1CmYc6M3Er/" target="_blank" rel="noopener" class="media-btn secondary">
+            <a href="https://www.facebook.com/share/v/1CmYc6M3Er/" target="_blank" rel="noopener noreferrer" class="media-btn secondary">
               الفيديو (Facebook) ↗
             </a>
           </div>
@@ -1211,14 +1355,16 @@
 
       </div>
     </section>
-</main>
+
+    </main>
+
     <footer>
       <strong>ملف تعريفي وتوثيقي مستقل لـ بلال حسين الرفاعي (أبو كرم)</strong> عمّان، المملكة الأردنية الهاشمية
       <div>
         <a href="cv.html" class="link-pill">
           السيرة الذاتية الكاملة
         </a>
-        <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener" class="link-pill">
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJj1JnQQBfGxURlcsKlm3G7dE" target="_blank" rel="noopener noreferrer" class="link-pill">
           📍 العنوان — عمّان، الأردن (عرض على الخريطة ↗)
         </a>
       </div>
@@ -1245,6 +1391,9 @@
     function closeLightbox() {
       document.getElementById('lightbox').classList.remove('active');
     }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
   </script>
 
 </body>
